@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "protected_areas",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "pa_id": "WDPA-IN-94821", "name": "Melghat Tiger Reserve - Core Critical Habitat", "designation": "National Park / Tiger Reserve Core", "iucn_category": "II", "legal_status": "Designated Protected Area (Wildlife Protection Act, 1972)", "governance": "Federal / State Forest Department", "is_core": true, "weight": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 77.24, 21.415 ], [ 77.24, 21.485 ], [ 77.165, 21.485 ], [ 77.165, 21.415 ], [ 77.24, 21.415 ] ] ] } },
+{ "type": "Feature", "properties": { "pa_id": "WDPA-IN-94822", "name": "Melghat Tiger Reserve - Eco-Sensitive Buffer Zone", "designation": "Eco-Sensitive Buffer Zone", "iucn_category": "VI", "legal_status": "Regulated Multiple-Use Buffer", "governance": "Joint Forest Management / Revenue Department", "is_core": false, "weight": 0.5 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 77.25, 21.4 ], [ 77.25, 21.5 ], [ 77.15, 21.5 ], [ 77.15, 21.4 ], [ 77.25, 21.4 ] ] ] } }
+]
+}

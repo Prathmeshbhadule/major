@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Streamlit config & cache
+.streamlit/
+
+# Local databases & operational outputs
+*.db
+*.sqlite3
+outputs/changes/*.png
+outputs/changes/*.tif
+outputs/changes/*.tiff
+outputs/reports/*.txt
+outputs/reports/*.md
+outputs/exports/*.csv
+
+# Raw and processed large satellite imagery (keep samples)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Environment variables & secrets
+.env
+.env.local
+*.pem
+credentials.json
+service-account*.json
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

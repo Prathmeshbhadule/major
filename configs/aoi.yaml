@@ -1,0 +1,79 @@
+# ForestWatch AI / ForestGuard AOI Configuration
+# NOTE: The coordinates below represent an example area of interest (Melghat Forest Region, Maharashtra, India).
+# These coordinates are explicitly labelled as PLACEHOLDERS until the selected forest reserve boundary is ground-verified.
+
+google_cloud:
+  project_id: "major-513217"
+  project_number: "566184026341"
+  project_name: "Major"
+
+study_area:
+  name: "Melghat Forest Region, Maharashtra (Placeholder Study Area)"
+  state: "Maharashtra"
+  country: "India"
+  is_placeholder: true
+  description: "Dry deciduous and teak forest corridor in the Satpura mountain range, Amravati district."
+
+# Geographic Bounding Box (WGS84 Coordinates in Decimal Degrees)
+# [min_lon, min_lat, max_lon, max_lat]
+bounding_box:
+  min_longitude: 77.1500
+  min_latitude: 21.4000
+  max_longitude: 77.2500
+  max_latitude: 21.5000
+
+# Coordinate Reference Systems
+crs:
+  geographic: "EPSG:4326"
+  projected: "EPSG:32643"  # UTM Zone 43N (appropriate for Maharashtra / central India for metric area calculations)
+
+# Multi-Temporal Observation Periods
+observation_periods:
+  analysis_start_date: "2023-01-01"
+  analysis_end_date: "2024-05-31"
+  period_1_baseline:
+    name: "Baseline Period (Earlier)"
+    start_date: "2023-01-01"
+    end_date: "2023-05-31"
+  period_2_target:
+    name: "Target Observation Period (Later)"
+    start_date: "2024-01-01"
+    end_date: "2024-05-31"
+
+# Satellite Imagery Parameters (Sentinel-2 Primary)
+satellite_parameters:
+  primary_collection: "COPERNICUS/S2_SR_HARMONIZED"
+  max_cloud_cover_percentage: 20.0
+  cloud_mask_source: "SCL"  # Scene Classification Layer (SCL) or QA60
+  spatial_resolution_meters: 10
+  fallback_offline_dataset: "data/samples/demo_sentinel2_2023_melghat.tif"
+
+# Change Detection Parameters
+change_detection:
+  algorithm: "NDVI_DIFFERENCE"
+  ndvi_drop_threshold: 0.20  # Flag pixels where dNDVI = (NDVI_t1 - NDVI_t2) >= 0.20
+  min_cluster_pixels: 5      # Noise suppression threshold
+  min_patch_area_ha: 0.25    # Minimum contiguous disturbance area (0.25 ha)
+
+# Protected Area Screening
+protected_area:
+  dataset_path: "data/reference/protected_areas.geojson"
+  strict_reserve_weight: 1.0
+  buffer_zone_weight: 0.5
+  outside_boundary_weight: 0.1
+
+# AI Risk Prediction Model Parameters
+risk_prediction:
+  model_type: "RandomForestClassifier"
+  n_estimators: 100
+  max_depth: 8
+  random_state: 42
+  prediction_horizon: "Next 6-12 Months"
+  validation_strategy: "Spatial-Stratified Train/Test Split"
+
+# Prevention Prioritization Multi-Criteria Weights (Sum = 1.0)
+prevention_weights:
+  predicted_risk_weight: 0.40
+  recent_disturbance_weight: 0.30
+  protected_area_overlap_weight: 0.20
+  accessibility_proxy_weight: 0.10
