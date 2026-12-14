@@ -18,6 +18,7 @@ from rasterio.transform import Affine
 
 from modules.image_processing import load_image_as_array, normalize_to_uint8, create_change_overlay
 from modules.change_detection import compute_ndvi, apply_noise_filter
+from modules.india_regions import get_recommended_crs_for_bbox
 
 logger = logging.getLogger("ForestGuard.ChangeDetection")
 
@@ -166,17 +167,20 @@ class ForestChangeDetector:
 
         gdf = gpd.GeoDataFrame(records, crs=crs_str)
 
-        # Metric area calculation: project to UTM or calculate geodesic area
+        # Metric area calculation: dynamically select appropriate UTM Zone or India Equal-Area CRS
         if gdf.crs and gdf.crs.is_geographic:
-            # Reproject to UTM Zone 43N (appropriate for central India / Maharashtra) for physical area
-            utm_crs = "EPSG:32643"
             try:
-                gdf_proj = gdf.to_crs(utm_crs)
+                bounds = gdf.total_bounds  # [minx, miny, maxx, maxy]
+                if (bounds[2] - bounds[0]) > 6.0:
+                    metric_crs = "EPSG:7755"  # India NSF LCC for multi-zone / pan-India extents
+                else:
+                    metric_crs = gdf.estimate_utm_crs() or get_recommended_crs_for_bbox(list(bounds))
+                gdf_proj = gdf.to_crs(metric_crs)
                 areas_m2 = gdf_proj.geometry.area
                 gdf["area_ha"] = (areas_m2 / 10000.0).round(3)
                 gdf["area_sqkm"] = (areas_m2 / 1000000.0).round(4)
             except Exception as e:
-                logger.warning("Reprojection to UTM failed: %s. Using degree estimate.", str(e))
+                logger.warning("Reprojection to metric CRS failed: %s. Using fallback.", str(e))
                 gdf["area_ha"] = 1.0
                 gdf["area_sqkm"] = 0.01
         else:

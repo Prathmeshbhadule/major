@@ -8,18 +8,24 @@ import os
 import uuid
 import streamlit as st
 import numpy as np
+import pandas as pd
 from PIL import Image
 
 from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header
 from modules.change_detection import detect_rgb_difference, detect_ndvi_change
 from modules.area_calculation import calculate_affected_area
 from modules.alert_generation import evaluate_and_generate_alert
+from src.change_detection import ForestChangeDetector
+from src.protected_area import ProtectedAreaScreeningEngine
+from src.legality_screening import IllegalityScreeningEngine
+from src.gee_client import GEEClient
 from modules.image_processing import (
     load_image_as_array,
     normalize_to_uint8,
     array_to_png_bytes
 )
 from modules.database import save_analysis
+from modules.india_regions import get_realtime_comparison_windows
 from modules.report_generation import (
     generate_change_results_csv,
     generate_summary_report_markdown
@@ -49,13 +55,14 @@ if not os.path.exists(default_early):
 if "loaded_early_array" not in st.session_state or st.session_state["loaded_early_array"] is None:
     arr_e, meta_e = load_image_as_array(default_early)
     arr_l, meta_l = load_image_as_array(default_late)
+    win = get_realtime_comparison_windows()
     st.session_state["loaded_early_array"] = arr_e
     st.session_state["loaded_late_array"] = arr_l
     st.session_state["active_dataset_metadata"] = {
-        "region_name": "Melghat Tiger Reserve, Maharashtra (Sample)",
-        "date_earlier": "2023-03-15",
-        "date_later": "2024-03-20",
-        "data_source": "Sentinel-2 (Simulated Demonstration)",
+        "region_name": "Central India Reference Sector",
+        "date_earlier": win["p1_start"],
+        "date_later": win["p2_end"],
+        "data_source": "Sentinel-2 MSI (Local Reference)",
         "meta_early": meta_e,
         "meta_late": meta_l
     }
@@ -66,11 +73,11 @@ active_meta = st.session_state.get("active_dataset_metadata", {})
 
 # Metadata information banner
 st.markdown(f"""
-<div style="background: white; border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px 16px; margin-bottom: 20px;">
-    <b>Active Target:</b> {active_meta.get('region_name', 'Monitoring Area')} &nbsp;|&nbsp;
+<div class="gl-panel" style="font-size: 13.5px;">
+    <b style="color: #10b981;">Active Target:</b> {active_meta.get('region_name', 'Monitoring Area')} &nbsp;|&nbsp;
     <b>Baseline:</b> {active_meta.get('date_earlier', 'T1')} &nbsp;|&nbsp;
     <b>Target:</b> {active_meta.get('date_later', 'T2')} &nbsp;|&nbsp;
-    <b>Data Source:</b> {active_meta.get('data_source', 'Satellite Imagery')} &nbsp;|&nbsp;
+    <b>Source:</b> {active_meta.get('data_source', 'Satellite Imagery')} &nbsp;|&nbsp;
     <b>Channels:</b> {arr_early.shape[2] if arr_early is not None and arr_early.ndim >= 3 else 1} Bands
 </div>
 """, unsafe_allow_html=True)
@@ -109,6 +116,11 @@ with col_p2:
             help="Threshold for vegetation loss: dNDVI = NDVI_earlier - NDVI_later > Threshold."
         )
         filter_noise = st.checkbox("Apply Morphological Noise Filter", value=True)
+    query_live_legality = st.checkbox(
+        "Query Live GEE Illegality Context (WorldCover + FIRMS)",
+        value=False,
+        help="When georeferenced imagery and Earth Engine credentials are active, fetches ESA WorldCover v200 land-cover and NASA FIRMS fire hotspots for the 5-parameter illegality screen."
+    )
 
 with col_p3:
     st.markdown("<div style='padding-top: 28px;'>", unsafe_allow_html=True)
@@ -148,6 +160,67 @@ if run_btn or st.session_state.get("current_analysis") is None:
                 affected_pixels=res["affected_pixels"]
             )
 
+            # 5-Parameter Illegality Screening Pipeline
+            detector = ForestChangeDetector()
+            poly_gdf = detector.polygonize_change_mask(
+                res["change_mask"],
+                dndvi_raster=res["change_mask"],
+                metadata=meta_source
+            )
+            gee_ctx = {}
+            if not poly_gdf.empty:
+                b_dict = meta_source.get("bounds") or {}
+                if area_res.get("is_georeferenced") and all(k in b_dict for k in ("left", "bottom", "right", "top")):
+                    bbox = [b_dict["left"], b_dict["bottom"], b_dict["right"], b_dict["top"]]
+                    pa_engine = ProtectedAreaScreeningEngine(
+                        boundary_path="data/reference/protected_areas.geojson",
+                        bbox=bbox,
+                        region_name=active_meta.get("region_name", "Monitored Region")
+                    )
+                    poly_gdf = pa_engine.intersect_disturbances(poly_gdf)
+                    if query_live_legality:
+                        gee_inst = GEEClient()
+                        gee_inst.authenticate_and_initialize()
+                        if gee_inst.is_authenticated:
+                            ctx_ok, _, ctx_data = gee_inst.get_legality_context_gee(
+                                bbox,
+                                active_meta.get("date_earlier", "2025-01-01"),
+                                active_meta.get("date_later", "2025-12-31")
+                            )
+                            if ctx_ok:
+                                gee_ctx = ctx_data
+                else:
+                    poly_gdf["protected_area_intersection"] = "Unverified (No geospatial CRS)"
+
+                legality_engine = IllegalityScreeningEngine()
+                poly_gdf = legality_engine.evaluate_disturbances(poly_gdf, gee_context=gee_ctx)
+                legality_summary = legality_engine.summarize_legality(poly_gdf)
+                if area_res.get("is_georeferenced"):
+                    detector.export_geojson(poly_gdf, "outputs/tables/candidate_disturbances.geojson")
+                cols_keep = [
+                    c for c in [
+                        "region_id", "area_ha", "protected_area_intersection",
+                        "land_cover_class", "fire_hotspot_detected",
+                        "rectangularity_score", "permit_overlap",
+                        "illegality_suspicion_score", "legality_screening_status",
+                        "legality_rationale"
+                    ] if c in poly_gdf.columns
+                ]
+                legality_records = poly_gdf[cols_keep].sort_values(
+                    by="illegality_suspicion_score", ascending=False
+                ).head(25).to_dict(orient="records")
+            else:
+                legality_summary = {
+                    "high_suspicion_count": 0,
+                    "moderate_suspicion_count": 0,
+                    "natural_or_agri_count": 0,
+                    "permitted_count": 0,
+                    "max_suspicion_score": 0.0,
+                    "mean_suspicion_score": 0.0,
+                    "top_status": "NO_DISTURBANCE_PATCHES"
+                }
+                legality_records = []
+
             # Store in session state
             analysis_id = f"ANL-{uuid.uuid4().hex[:8].upper()}"
             analysis_meta = {
@@ -168,6 +241,9 @@ if run_btn or st.session_state.get("current_analysis") is None:
                 "data_source": active_meta.get("data_source", "Satellite Imagery"),
                 "processing_duration_sec": res["processing_duration_sec"],
                 "crs": area_res["crs"],
+                "legality_summary": legality_summary,
+                "legality_records": legality_records,
+                "gee_context": gee_ctx,
                 "created_at": None
             }
 
@@ -180,6 +256,8 @@ if run_btn or st.session_state.get("current_analysis") is None:
                 change_percentage=res["change_percentage"],
                 affected_area_ha=area_res["affected_area_ha"],
                 method=res["method"],
+                illegality_score=legality_summary["max_suspicion_score"] if legality_records else None,
+                legality_status=legality_summary["top_status"] if legality_records else None,
                 auto_persist=True
             )
 
@@ -218,13 +296,36 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
         sev = alert.get("severity", "LOW")
         sev_color = "#dc2626" if sev == "HIGH" else ("#d97706" if sev == "MEDIUM" else "#2563eb")
         st.markdown(f"""
-        <div style="background: white; border-left: 5px solid {sev_color}; border-radius: 6px; padding: 14px 18px; margin: 15px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
-            <b style="color: {sev_color}; font-size: 15px;">🚨 ALERT GENERATED: {alert.get('alert_id')} ({sev} SEVERITY)</b><br>
-            <span style="color: #334155; font-size: 13px;">{alert.get('reason')}</span><br>
-            <span style="color: #1b5e20; font-size: 12px; font-weight: 600;">Recommended Action:</span>
-            <span style="color: #475569; font-size: 12px;">{alert.get('recommended_action')}</span>
+        <div class="gl-panel" style="border-left: 4px solid {sev_color}; margin: 15px 0;">
+            <b style="color: {sev_color}; font-size: 14.5px;">ALERT GENERATED: {alert.get('alert_id')} ({sev} SEVERITY)</b><br>
+            <span style="font-size: 13px;">{alert.get('reason')}</span><br>
+            <span style="color: #10b981; font-size: 12px; font-weight: 600;">Recommended Action:</span>
+            <span style="font-size: 12px;">{alert.get('recommended_action')}</span>
         </div>
         """, unsafe_allow_html=True)
+
+    # 5-Parameter Illegality Screening Breakdown
+    leg_sum = meta.get("legality_summary")
+    leg_recs = meta.get("legality_records", [])
+    if leg_sum and leg_recs:
+        st.subheader("⚖️ 5-Parameter Illegality Screening Breakdown")
+        st.caption(
+            "Combines (1) WDPA Protected-Area overlap, (2) ESA WorldCover forest/cropland context, "
+            "(3) NASA FIRMS active fire exclusion, (4) Polygon clearing rectangularity, and "
+            "(5) Approved clearances GeoJSON check. This is administrative triage — not a legal determination."
+        )
+        l1, l2, l3, l4 = st.columns(4)
+        with l1:
+            st.metric("Top Screening Status", leg_sum.get("top_status", "UNSCREENED").replace("_", " ").title())
+        with l2:
+            st.metric("Max Suspicion Score", f"{leg_sum.get('max_suspicion_score', 0.0):.2f} / 1.00")
+        with l3:
+            st.metric("High-Suspicion Patches", f"{leg_sum.get('high_suspicion_count', 0)}")
+        with l4:
+            st.metric("Natural / Agri / Permitted", f"{leg_sum.get('natural_or_agri_count', 0) + leg_sum.get('permitted_count', 0)}")
+
+        df_leg = pd.DataFrame(leg_recs)
+        st.dataframe(df_leg, use_container_width=True, hide_index=True)
 
     # Visual Inspection Panels
     st.subheader("🖼️ Visual Comparison & Disturbance Maps")

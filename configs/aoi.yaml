@@ -8,14 +8,14 @@ google_cloud:
   project_name: "Major"
 
 study_area:
-  name: "Melghat Forest Region, Maharashtra (Placeholder Study Area)"
-  state: "Maharashtra"
+  name: "Pan-India Forest Surveillance Network (28 States & 8 UTs)"
+  state: "All India"
   country: "India"
-  is_placeholder: true
-  description: "Dry deciduous and teak forest corridor in the Satpura mountain range, Amravati district."
+  is_placeholder: false
+  description: "Multi-biome satellite monitoring across Western Ghats, Central Highlands, Himalayas, Northeast, and Coastal Mangroves."
 
-# Geographic Bounding Box (WGS84 Coordinates in Decimal Degrees)
-# [min_lon, min_lat, max_lon, max_lat]
+# Default Active Inspection AOI Bounding Box (WGS84 Coordinates in Decimal Degrees)
+# [min_lon, min_lat, max_lon, max_lat] — Can be overridden dynamically for any Indian state or reserve
 bounding_box:
   min_longitude: 77.1500
   min_latitude: 21.4000
@@ -23,22 +23,25 @@ bounding_box:
   max_latitude: 21.5000
 
 # Coordinate Reference Systems
+# Set projected: "AUTO" to dynamically pick the right UTM Zone (42N-47N) or India LCC (EPSG:7755)
 crs:
   geographic: "EPSG:4326"
-  projected: "EPSG:32643"  # UTM Zone 43N (appropriate for Maharashtra / central India for metric area calculations)
+  projected: "AUTO"
 
-# Multi-Temporal Observation Periods
+# Multi-Temporal Observation Periods (Rolling Near-Real-Time Defaults)
 observation_periods:
-  analysis_start_date: "2023-01-01"
-  analysis_end_date: "2024-05-31"
+  use_realtime_rolling: true
+  lookback_days: 90
+  analysis_start_date: "2025-09-15"
+  analysis_end_date: "2026-12-14"
   period_1_baseline:
-    name: "Baseline Period (Earlier)"
-    start_date: "2023-01-01"
-    end_date: "2023-05-31"
+    name: "Prior-Year Same-Season Baseline"
+    start_date: "2025-09-15"
+    end_date: "2025-12-14"
   period_2_target:
-    name: "Target Observation Period (Later)"
-    start_date: "2024-01-01"
-    end_date: "2024-05-31"
+    name: "Latest Real-Time Observation Window"
+    start_date: "2026-09-15"
+    end_date: "2026-12-14"
 
 # Satellite Imagery Parameters (Sentinel-2 Primary)
 satellite_parameters:

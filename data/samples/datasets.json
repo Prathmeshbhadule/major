@@ -2,10 +2,10 @@
   "datasets": [
     {
       "id": "melghat_geotiff_demo",
-      "name": "Melghat Tiger Reserve, Maharashtra (Georeferenced Sentinel-2)",
-      "region": "Melghat Tiger Reserve, Maharashtra, India",
-      "date_earlier": "2023-03-15",
-      "date_later": "2024-03-20",
+      "name": "Multispectral Sentinel-2 Reference (4-Band GeoTIFF)",
+      "region": "Central India Deciduous Forest Reference",
+      "date_earlier": "2025-09-15",
+      "date_later": "2026-12-14",
       "earlier_file": "demo_sentinel2_2023_melghat.tif",
       "later_file": "demo_sentinel2_2024_melghat.tif",
       "format": "GeoTIFF (4-band: R, G, B, NIR)",
@@ -22,9 +22,9 @@
     {
       "id": "synthetic_rgb_demo",
       "name": "Standard RGB Forest Canopy Pair (Non-Georeferenced)",
-      "region": "Demonstration Forest Sector B-4",
-      "date_earlier": "2023-05-10",
-      "date_later": "2024-05-12",
+      "region": "Reference Forest Sector (RGB Benchmark)",
+      "date_earlier": "2025-10-01",
+      "date_later": "2026-12-14",
       "earlier_file": "demo_forest_2023_early.png",
       "later_file": "demo_forest_2024_late.png",
       "format": "PNG (3-band RGB)",

@@ -72,17 +72,25 @@ filtered_alerts = list_alerts(
 st.subheader("📋 Alert Incident Registry")
 if filtered_alerts:
     df = pd.DataFrame(filtered_alerts)
-    
+    if "illegality_score" not in df.columns:
+        df["illegality_score"] = None
+    if "legality_status" not in df.columns:
+        df["legality_status"] = "UNSCREENED"
+
     # Format columns for display
     display_cols = [
-        "alert_id", "region_name", "severity", "change_percentage",
-        "affected_area_ha", "verification_status", "detection_date"
+        "alert_id", "region_name", "severity", "legality_status", "illegality_score",
+        "change_percentage", "affected_area_ha", "verification_status", "detection_date"
     ]
     df_display = df[display_cols].copy()
     df_display.columns = [
-        "Alert ID", "Region", "Severity", "Canopy Loss %",
-        "Estimated Area (ha)", "Verification Status", "Detection Date"
+        "Alert ID", "Region", "Severity", "Legality Screening", "Illegality Score",
+        "Canopy Loss %", "Estimated Area (ha)", "Verification Status", "Detection Date"
     ]
+    df_display["Legality Screening"] = df_display["Legality Screening"].fillna("UNSCREENED")
+    df_display["Illegality Score"] = df_display["Illegality Score"].apply(
+        lambda v: f"{float(v):.2f}" if pd.notnull(v) else "N/A"
+    )
     df_display["Canopy Loss %"] = df_display["Canopy Loss %"].apply(lambda v: f"{v:.2f}%")
     df_display["Estimated Area (ha)"] = df_display["Estimated Area (ha)"].apply(
         lambda v: f"{v:.2f} ha" if pd.notnull(v) else "Georeferenced area unavailable"
@@ -105,18 +113,23 @@ if filtered_alerts:
             sev = selected_alert.get("severity", "LOW")
             sev_color = "#dc2626" if sev == "HIGH" else ("#d97706" if sev == "MEDIUM" else "#2563eb")
             
+            leg_score_val = selected_alert.get("illegality_score")
+            leg_score_txt = f"{float(leg_score_val):.2f} / 1.00" if leg_score_val is not None else "Not screened"
+            leg_status_txt = selected_alert.get("legality_status") or "UNSCREENED"
             st.markdown(f"""
-            <div style="background: white; border-left: 5px solid {sev_color}; border-radius: 6px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.06);">
-                <h4 style="margin: 0 0 6px 0; color: #1e293b;">Incident: {selected_alert['alert_id']} ({sev} Severity)</h4>
-                <p style="margin: 4px 0;"><b>Region:</b> {selected_alert['region_name']}</p>
-                <p style="margin: 4px 0;"><b>Comparison Period:</b> {selected_alert['comparison_period']}</p>
-                <p style="margin: 4px 0;"><b>Detected Canopy Loss:</b> {selected_alert['change_percentage']:.2f}%</p>
-                <p style="margin: 4px 0;"><b>Affected Area:</b> {f"{selected_alert['affected_area_ha']:.2f} ha" if selected_alert.get('affected_area_ha') else 'Geographic area unavailable'}</p>
-                <p style="margin: 6px 0;"><b>Reason for Trigger:</b><br><span style="color: #475569;">{selected_alert['reason']}</span></p>
-                <p style="margin: 6px 0;"><b>Recommended Follow-Up Action:</b><br><span style="color: #1b5e20; font-weight: 500;">{selected_alert['recommended_action']}</span></p>
-                <p style="margin: 4px 0; font-size: 12px; color: #94a3b8;">Logged at: {selected_alert['created_at']}</p>
-            </div>
-            """, unsafe_allow_html=True)
+<div class="gl-panel" style="border-left: 4px solid {sev_color};">
+    <div class="gl-panel-label">Alert Details</div>
+    <h4 style="margin: 0 0 8px 0;">Incident: {selected_alert['alert_id']} ({sev} Severity)</h4>
+    <p style="margin: 4px 0; font-size: 13.5px;"><b>Region:</b> {selected_alert['region_name']}</p>
+    <p style="margin: 4px 0; font-size: 13.5px;"><b>Comparison Period:</b> {selected_alert['comparison_period']}</p>
+    <p style="margin: 4px 0; font-size: 13.5px;"><b>Detected Canopy Loss:</b> {selected_alert['change_percentage']:.2f}%</p>
+    <p style="margin: 4px 0; font-size: 13.5px;"><b>Affected Area:</b> {f"{selected_alert['affected_area_ha']:.2f} ha" if selected_alert.get('affected_area_ha') else 'Geographic area unavailable'}</p>
+    <p style="margin: 4px 0; font-size: 13.5px;"><b>Legality Screening Status:</b> <code>{leg_status_txt}</code> &nbsp;|&nbsp; <b>Illegality Score:</b> <b>{leg_score_txt}</b></p>
+    <p style="margin: 8px 0; font-size: 13.5px;"><b>Reason for Trigger:</b><br>{selected_alert['reason']}</p>
+    <p style="margin: 8px 0; font-size: 13.5px;"><b>Recommended Follow-Up Action:</b><br><span style="color: #10b981; font-weight: 600;">{selected_alert['recommended_action']}</span></p>
+    <p style="margin: 4px 0; font-size: 12px; opacity: 0.75;">Logged at: {selected_alert['created_at']}</p>
+</div>
+""", unsafe_allow_html=True)
 
         with c_det2:
             st.markdown("#### Change Status")

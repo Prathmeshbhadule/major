@@ -69,11 +69,43 @@ def init_db(db_path: Optional[str] = None) -> None:
                     reason TEXT NOT NULL,
                     recommended_action TEXT NOT NULL,
                     verification_status TEXT NOT NULL DEFAULT 'PENDING',
+                    illegality_score REAL,
+                    legality_status TEXT DEFAULT 'UNSCREENED',
                     created_at TEXT NOT NULL,
                     FOREIGN KEY (analysis_id) REFERENCES analyses (analysis_id)
                 )
             """)
-            
+
+            # Safe migration for existing databases lacking legality columns
+            cursor.execute("PRAGMA table_info(alerts)")
+            existing_cols = {row[1] for row in cursor.fetchall()}
+            if "illegality_score" not in existing_cols:
+                cursor.execute("ALTER TABLE alerts ADD COLUMN illegality_score REAL")
+            if "legality_status" not in existing_cols:
+                cursor.execute("ALTER TABLE alerts ADD COLUMN legality_status TEXT DEFAULT 'UNSCREENED'")
+
+            # Users table for Login / Register authentication
+            cursor.execute("""
+                CREATE TABLE IF NOT EXISTS users (
+                    user_id TEXT PRIMARY KEY,
+                    full_name TEXT NOT NULL,
+                    email TEXT UNIQUE NOT NULL,
+                    role TEXT NOT NULL DEFAULT 'Forest Analyst',
+                    password_hash TEXT NOT NULL,
+                    preferred_theme TEXT DEFAULT 'Light',
+                    created_at TEXT NOT NULL
+                )
+            """)
+
+            # Global persistent application settings (e.g., global UI theme across all modules)
+            cursor.execute("""
+                CREATE TABLE IF NOT EXISTS app_settings (
+                    key TEXT PRIMARY KEY,
+                    value TEXT NOT NULL,
+                    updated_at TEXT NOT NULL
+                )
+            """)
+
             conn.commit()
             logger.info("Database initialized successfully at %s", path)
     except sqlite3.Error as e:
@@ -146,25 +178,31 @@ def get_analysis_by_id(analysis_id: str, db_path: Optional[str] = None) -> Optio
 def save_alert(data: Dict[str, Any], db_path: Optional[str] = None) -> bool:
     """Inserts a new alert record using parameterized SQL."""
     path = db_path or DEFAULT_DB_PATH
+    init_db(path)
     sql = """
         INSERT OR REPLACE INTO alerts (
             alert_id, analysis_id, region_name, detection_date,
             comparison_period, change_percentage, affected_area_ha,
-            severity, reason, recommended_action, verification_status, created_at
+            severity, reason, recommended_action, verification_status,
+            illegality_score, legality_status, created_at
         ) VALUES (
             :alert_id, :analysis_id, :region_name, :detection_date,
             :comparison_period, :change_percentage, :affected_area_ha,
-            :severity, :reason, :recommended_action, :verification_status, :created_at
+            :severity, :reason, :recommended_action, :verification_status,
+            :illegality_score, :legality_status, :created_at
         )
     """
     try:
-        if "created_at" not in data or not data["created_at"]:
-            data["created_at"] = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")
-        if "verification_status" not in data or not data["verification_status"]:
-            data["verification_status"] = "PENDING"
+        payload = dict(data)
+        if not payload.get("created_at"):
+            payload["created_at"] = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")
+        if not payload.get("verification_status"):
+            payload["verification_status"] = "PENDING"
+        payload.setdefault("illegality_score", None)
+        payload.setdefault("legality_status", "UNSCREENED")
         with get_db_connection(path) as conn:
             cursor = conn.cursor()
-            cursor.execute(sql, data)
+            cursor.execute(sql, payload)
             conn.commit()
         return True
     except sqlite3.Error as e:
@@ -269,3 +307,105 @@ def get_summary_stats(db_path: Optional[str] = None) -> Dict[str, Any]:
     except sqlite3.Error as e:
         logger.error("Error calculating summary stats: %s", str(e))
         return stats
+
+
+def get_app_setting(key: str, default: Optional[str] = None, db_path: Optional[str] = None) -> Optional[str]:
+    """Retrieves a persisted global application setting from SQLite."""
+    path = db_path or DEFAULT_DB_PATH
+    try:
+        init_db(path)
+        with get_db_connection(path) as conn:
+            cursor = conn.cursor()
+            cursor.execute("SELECT value FROM app_settings WHERE key = ?", (key,))
+            row = cursor.fetchone()
+            return row[0] if row else default
+    except sqlite3.Error as e:
+        logger.warning("Error reading app_setting '%s': %s", key, str(e))
+        return default
+
+
+def set_app_setting(key: str, value: str, db_path: Optional[str] = None) -> bool:
+    """Persists a global application setting in SQLite."""
+    path = db_path or DEFAULT_DB_PATH
+    try:
+        init_db(path)
+        now_str = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")
+        with get_db_connection(path) as conn:
+            cursor = conn.cursor()
+            cursor.execute(
+                """
+                INSERT INTO app_settings (key, value, updated_at)
+                VALUES (?, ?, ?)
+                ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at
+                """,
+                (key, value, now_str)
+            )
+            conn.commit()
+        return True
+    except sqlite3.Error as e:
+        logger.error("Error saving app_setting '%s': %s", key, str(e))
+        return False
+
+
+def create_user(user_data: Dict[str, Any], db_path: Optional[str] = None) -> bool:
+    """Inserts a new user account into the SQLite users table."""
+    path = db_path or DEFAULT_DB_PATH
+    init_db(path)
+    sql = """
+        INSERT INTO users (
+            user_id, full_name, email, role, password_hash, preferred_theme, created_at
+        ) VALUES (
+            :user_id, :full_name, :email, :role, :password_hash, :preferred_theme, :created_at
+        )
+    """
+    try:
+        payload = dict(user_data)
+        payload["email"] = str(payload["email"]).strip().lower()
+        payload.setdefault("role", "Forest Analyst")
+        payload.setdefault("preferred_theme", "Light")
+        if not payload.get("created_at"):
+            payload["created_at"] = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")
+        with get_db_connection(path) as conn:
+            cursor = conn.cursor()
+            cursor.execute(sql, payload)
+            conn.commit()
+        return True
+    except sqlite3.Error as e:
+        logger.warning("Error creating user %s: %s", user_data.get("email"), str(e))
+        return False
+
+
+def get_user_by_email(email: str, db_path: Optional[str] = None) -> Optional[Dict[str, Any]]:
+    """Fetches a user record by email (case-insensitive)."""
+    path = db_path or DEFAULT_DB_PATH
+    init_db(path)
+    clean_email = str(email or "").strip().lower()
+    if not clean_email:
+        return None
+    try:
+        with get_db_connection(path) as conn:
+            cursor = conn.cursor()
+            cursor.execute("SELECT * FROM users WHERE email = ?", (clean_email,))
+            row = cursor.fetchone()
+            return dict(row) if row else None
+    except sqlite3.Error as e:
+        logger.error("Error fetching user %s: %s", clean_email, str(e))
+        return None
+
+
+def update_user_theme(email: str, theme: str, db_path: Optional[str] = None) -> bool:
+    """Updates the user's preferred theme in SQLite."""
+    path = db_path or DEFAULT_DB_PATH
+    clean_email = str(email or "").strip().lower()
+    if not clean_email:
+        return False
+    try:
+        init_db(path)
+        with get_db_connection(path) as conn:
+            cursor = conn.cursor()
+            cursor.execute("UPDATE users SET preferred_theme = ? WHERE email = ?", (theme, clean_email))
+            conn.commit()
+            return cursor.rowcount > 0
+    except sqlite3.Error as e:
+        logger.warning("Could not update preferred_theme for %s: %s", clean_email, str(e))
+        return False

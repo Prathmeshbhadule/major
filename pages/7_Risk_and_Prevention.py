@@ -10,7 +10,7 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header
+from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header, render_probability_bars
 from src.risk_prediction import ForestRiskPredictor
 from src.prevention import PreventionPrioritizer
 
@@ -109,13 +109,16 @@ with tab_risk:
             st.info("Execute `run_pipeline.py` to generate risk scores.")
 
     with c_r2:
-        st.subheader("⚖️ Feature Importance Ranking")
+        st.subheader("Feature Importance Ranking")
         feat_imp = metrics.get("feature_importance", {})
         if feat_imp:
-            feat_df = pd.DataFrame(list(feat_imp.items()), columns=["Feature", "Importance"])
-            feat_df["Feature"] = feat_df["Feature"].apply(lambda s: s.replace("_", " ").title())
-            feat_df = feat_df.sort_values(by="Importance", ascending=True)
-            st.bar_chart(feat_df.set_index("Feature"), horizontal=True, color="#1b5e20")
+            pretty_imp = {k.replace("_", " ").title(): v * 100.0 for k, v in feat_imp.items()}
+            render_probability_bars(
+                pretty_imp,
+                unit="%",
+                highlight_top=2,
+                panel_title="Random Forest Feature Weights"
+            )
         else:
             st.write("Feature importances will appear once model is trained.")
 
@@ -199,10 +202,10 @@ with tab_replay:
     replay_step = st.select_slider(
         "Observation Timeline Replay Step",
         options=[
-            "Step 1: Baseline Canopy (T1: Early 2023)",
-            "Step 2: Initial Dry Season Phenology (Mid 2023)",
-            "Step 3: Incipient Forest Fragmentation (Late 2023)",
-            "Step 4: Active Disturbance Cluster (T2: Early 2024)"
+            "Step 1: Prior-Year Same-Season Baseline (T1)",
+            "Step 2: Post-Monsoon Phenology Check",
+            "Step 3: Incipient Forest Fragmentation",
+            "Step 4: Current Real-Time Window (T2)"
         ]
     )
 

@@ -27,6 +27,8 @@ def evaluate_and_generate_alert(
     min_change_threshold: float = 3.0,
     medium_severity_threshold: float = 8.0,
     high_severity_threshold: float = 20.0,
+    illegality_score: Optional[float] = None,
+    legality_status: Optional[str] = None,
     auto_persist: bool = True
 ) -> Optional[Dict[str, Any]]:
     """
@@ -79,6 +81,10 @@ def evaluate_and_generate_alert(
     alert_id = f"ALT-{uuid.uuid4().hex[:8].upper()}"
     now_str = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC")
 
+    legality_note = ""
+    if illegality_score is not None and legality_status:
+        legality_note = f" Legality screening: {legality_status} (suspicion score {illegality_score:.2f})."
+
     alert_data = {
         "alert_id": alert_id,
         "analysis_id": analysis_id,
@@ -88,9 +94,11 @@ def evaluate_and_generate_alert(
         "change_percentage": float(change_percentage),
         "affected_area_ha": affected_area_ha,
         "severity": severity,
-        "reason": f"Potential forest-cover loss detected. {reason}",
+        "reason": f"Potential forest-cover loss detected. {reason}{legality_note}",
         "recommended_action": recommended_action,
         "verification_status": "PENDING",
+        "illegality_score": float(illegality_score) if illegality_score is not None else None,
+        "legality_status": legality_status or "UNSCREENED",
         "created_at": now_str
     }
 

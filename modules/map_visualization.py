@@ -9,34 +9,10 @@ clear disclaimers when using region centroids for non-georeferenced imagery.
 from typing import List, Dict, Any, Optional, Tuple
 import folium
 from folium import plugins
+from modules.india_regions import INDIA_FOREST_REGIONS
 
-# Default demonstration regions in Maharashtra, India
-DEMO_REGIONS = {
-    "Melghat Tiger Reserve, Maharashtra": {
-        "lat": 21.4500,
-        "lon": 77.2000,
-        "zoom": 11,
-        "bounds": [[21.25, 76.95], [21.65, 77.45]],
-        "state": "Maharashtra, India",
-        "description": "Demonstration forest region in the Satpura range, Amravati district."
-    },
-    "Tadoba Andhari Reserve, Maharashtra": {
-        "lat": 20.2500,
-        "lon": 79.3500,
-        "zoom": 11,
-        "bounds": [[20.10, 79.20], [20.40, 79.50]],
-        "state": "Maharashtra, India",
-        "description": "Demonstration dry deciduous forest reserve in Chandrapur district."
-    },
-    "Koyna Wildlife Sanctuary, Maharashtra": {
-        "lat": 17.5500,
-        "lon": 73.7500,
-        "zoom": 11,
-        "bounds": [[17.40, 73.60], [17.70, 73.90]],
-        "state": "Maharashtra, India",
-        "description": "Demonstration Western Ghats rainforest corridor in Satara district."
-    }
-}
+# Pan-India demonstration & monitoring regions (replaces Maharashtra-only list)
+DEMO_REGIONS = INDIA_FOREST_REGIONS
 
 
 def get_severity_color(severity: str) -> str:
@@ -164,26 +140,28 @@ def create_folium_map(
                 icon=folium.Icon(color=color, icon=icon_name, prefix="fa")
             ).add_to(marker_cluster)
 
-    # 4. Map Legend (Embedded HTML)
+    # 4. Map Legend (Embedded HTML with explicit dark text color for dark-mode compatibility)
     legend_html = """
     <div style="
         position: fixed;
         bottom: 25px;
         right: 25px;
         z-index: 1000;
-        background-color: white;
+        background-color: #ffffff;
+        color: #111827 !important;
+        border: 1px solid #cbd5e1;
         padding: 10px 14px;
         border-radius: 6px;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        box-shadow: 0 2px 6px rgba(0,0,0,0.35);
         font-family: Arial, sans-serif;
         font-size: 12px;
         line-height: 18px;
     ">
-        <b>Alert Severity Legend</b><br>
-        <i class="fa fa-circle" style="color:red"></i> High Severity (&ge; 20%)<br>
-        <i class="fa fa-circle" style="color:orange"></i> Medium Severity (8-20%)<br>
-        <i class="fa fa-circle" style="color:blue"></i> Low Severity (&lt; 8%)<br>
-        <span style="color:#2e7d32;">&#9632;</span> Monitoring Region Boundary
+        <b style="color: #111827;">Alert Severity Legend</b><br>
+        <i class="fa fa-circle" style="color:red"></i> <span style="color:#111827;">High Severity (&ge; 20%)</span><br>
+        <i class="fa fa-circle" style="color:orange"></i> <span style="color:#111827;">Medium Severity (8-20%)</span><br>
+        <i class="fa fa-circle" style="color:blue"></i> <span style="color:#111827;">Low Severity (&lt; 8%)</span><br>
+        <span style="color:#2e7d32;">&#9632;</span> <span style="color:#111827;">Monitoring Region Boundary</span>
     </div>
     """
     m.get_root().html.add_child(folium.Element(legend_html))

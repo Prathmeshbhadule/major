@@ -2,6 +2,7 @@
 ForestGuard AI - Prevention Prioritization Engine
 Module 6: Multi-Criteria Decision Analysis (MCDA), Normalized Weighted Scoring,
 Ranked Inspection Table, and Actionable Field Protocol Recommendations.
+Works across any geographical region in India via spatial boundary overlays.
 """
 
 import os
@@ -29,7 +30,6 @@ class PreventionPrioritizer:
         accessibility_weight: float = 0.10
     ):
         total = risk_weight + recent_disturbance_weight + protected_area_weight + accessibility_weight
-        # Normalize weights to sum exactly to 1.0
         self.w_risk = risk_weight / total
         self.w_dist = recent_disturbance_weight / total
         self.w_pa = protected_area_weight / total
@@ -44,9 +44,12 @@ class PreventionPrioritizer:
         """
         Calculates normalized composite priority score for each zone:
           Priority Score = w_risk * S_risk + w_dist * S_dist + w_pa * S_pa + w_acc * S_acc
+        Uses actual spatial overlay against protected_gdf (no hardcoded coordinates).
         """
         df = risk_grid_gdf.copy()
         n = len(df)
+        if n == 0:
+            return df
 
         # 1. Component 1: Predicted Risk Score (already [0, 1])
         s_risk = df["predicted_risk_score"].values if "predicted_risk_score" in df.columns else np.zeros(n)
@@ -55,8 +58,8 @@ class PreventionPrioritizer:
         recent_dist_ha = np.zeros(n)
         if disturbances_gdf is not None and not disturbances_gdf.empty:
             try:
-                # Spatial join: check which candidate disturbances intersect each zone
-                joined = gpd.sjoin(df[["zone_id", "geometry"]], disturbances_gdf[["area_ha", "geometry"]], how="inner", predicate="intersects")
+                dist_matched = disturbances_gdf.to_crs(df.crs) if df.crs and disturbances_gdf.crs != df.crs else disturbances_gdf
+                joined = gpd.sjoin(df[["zone_id", "geometry"]], dist_matched[["area_ha", "geometry"]], how="inner", predicate="intersects")
                 grouped = joined.groupby("zone_id")["area_ha"].sum()
                 for zid, ha in grouped.items():
                     idx = df[df["zone_id"] == zid].index
@@ -65,33 +68,60 @@ class PreventionPrioritizer:
                 logger.warning("Disturbance overlay failed: %s", str(e))
 
         df["recent_disturbance_ha"] = np.round(recent_dist_ha, 2)
-        # Normalize disturbance score to [0, 1] using min-max scaling with cap
-        max_dist = max(np.max(recent_dist_ha), 5.0)
+        max_dist = max(float(np.max(recent_dist_ha)), 5.0)
         s_dist = np.clip(recent_dist_ha / max_dist, 0.0, 1.0)
 
-        # 3. Component 3: Protected Area Ecological Weight
-        # 1.0 for Core Tiger Reserve, 0.5 for Buffer, 0.1 for outside
+        # 3. Component 3: Protected Area Ecological Weight via spatial intersection
+        if protected_gdf is None and os.path.exists("data/reference/protected_areas.geojson"):
+            try:
+                protected_gdf = gpd.read_file("data/reference/protected_areas.geojson")
+            except Exception:
+                protected_gdf = None
+
         s_pa = np.ones(n) * 0.1
-        pa_status = []
-        for _, row in df.iterrows():
-            c_lon = row["centroid_lon"]
-            c_lat = row["centroid_lat"]
-            # Melghat core sanctuary proxy: lon in [77.165, 77.240], lat in [21.415, 21.485]
-            if (77.165 <= c_lon <= 77.240) and (21.415 <= c_lat <= 21.485):
-                pa_status.append("Core Critical Tiger Habitat")
-                s_pa[len(pa_status)-1] = 1.0
-            elif (77.150 <= c_lon <= 77.250) and (21.400 <= c_lat <= 21.500):
-                pa_status.append("Regulated Buffer Zone")
-                s_pa[len(pa_status)-1] = 0.5
-            else:
-                pa_status.append("Outside Designated Sanctuary")
-                s_pa[len(pa_status)-1] = 0.1
+        pa_status = ["Outside Designated Sanctuary"] * n
+
+        if protected_gdf is not None and not protected_gdf.empty:
+            try:
+                pa_matched = protected_gdf.to_crs(df.crs) if df.crs and protected_gdf.crs != df.crs else protected_gdf.copy()
+                if "is_core" not in pa_matched.columns:
+                    pa_matched["is_core"] = True
+                pa_sorted = pa_matched.sort_values(by="is_core", ascending=False)
+                pa_join = gpd.sjoin(
+                    df[["zone_id", "geometry"]],
+                    pa_sorted[["is_core", "geometry"]],
+                    how="left",
+                    predicate="intersects"
+                ).sort_values(by=["zone_id", "is_core"], ascending=[True, False]).drop_duplicates(subset=["zone_id"])
+
+                pa_map = dict(zip(pa_join["zone_id"], pa_join["is_core"]))
+                for i, zid in enumerate(df["zone_id"]):
+                    val = pa_map.get(zid)
+                    if pd.notnull(val):
+                        if bool(val):
+                            pa_status[i] = "Core Critical Habitat"
+                            s_pa[i] = 1.0
+                        else:
+                            pa_status[i] = "Regulated Buffer Zone"
+                            s_pa[i] = 0.5
+            except Exception as e:
+                logger.warning("Protected area spatial join in prioritization failed: %s", str(e))
 
         df["protected_area_overlap"] = pa_status
 
-        # 4. Component 4: Accessibility Proxy (higher risk of illegal extraction near access points)
-        # Inverted distance to road/track proxy
-        s_acc = np.clip(1.0 - (df["centroid_lon"] - 77.15) / 0.1, 0.1, 0.9)
+        # 4. Component 4: Accessibility / Perimeter Exposure Proxy (normalized to active AOI bounds)
+        min_lon = float(df["centroid_lon"].min())
+        max_lon = float(df["centroid_lon"].max())
+        min_lat = float(df["centroid_lat"].min())
+        max_lat = float(df["centroid_lat"].max())
+        lon_span = max(max_lon - min_lon, 1e-6)
+        lat_span = max(max_lat - min_lat, 1e-6)
+
+        # Cells closer to AOI perimeter / approach corridor receive higher accessibility exposure
+        norm_lon = (df["centroid_lon"] - min_lon) / lon_span
+        norm_lat = (df["centroid_lat"] - min_lat) / lat_span
+        edge_proximity = np.maximum(np.abs(norm_lon - 0.5), np.abs(norm_lat - 0.5)) * 2.0
+        s_acc = np.clip(0.2 + 0.7 * edge_proximity, 0.1, 0.9)
 
         # Composite Multi-Criteria Priority Score
         priority_score = (
@@ -126,7 +156,6 @@ class PreventionPrioritizer:
         df["priority_category"] = categories
         df["recommended_action"] = actions
 
-        # Sort descending by priority score
         df = df.sort_values(by="priority_score", ascending=False).reset_index(drop=True)
         df["rank"] = df.index + 1
 
@@ -141,7 +170,6 @@ class PreventionPrioritizer:
         """Exports prioritized zones to CSV and GeoJSON for dashboard and GIS layers."""
         os.makedirs(os.path.dirname(output_csv), exist_ok=True)
         
-        # CSV Export (without heavy geometry)
         cols_csv = [
             "rank", "zone_id", "centroid_lat", "centroid_lon", "priority_score",
             "priority_category", "predicted_risk_score", "recent_disturbance_ha",
@@ -149,7 +177,5 @@ class PreventionPrioritizer:
         ]
         available_cols = [c for c in cols_csv if c in prioritized_gdf.columns]
         prioritized_gdf[available_cols].to_csv(output_csv, index=False)
-        
-        # GeoJSON Export
         prioritized_gdf.to_file(output_geojson, driver="GeoJSON")
         logger.info("Exported %d prioritized prevention zones to %s and %s", len(prioritized_gdf), output_csv, output_geojson)

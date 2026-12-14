@@ -221,7 +221,14 @@ def normalize_to_uint8(arr: np.ndarray) -> np.ndarray:
     elif max_val <= 255.0 and min_val >= 0.0 and max_val > 1.0:
         return np.clip(arr_clean, 0, 255).astype(np.uint8)
     elif max_val > min_val:
-        # Scale arbitrary range (e.g. 16-bit satellite imagery)
+        # Scale arbitrary range (e.g. 16-bit Sentinel-2 SR 0-10000) using 2nd-98th percentile stretch
+        valid_pixels = arr_clean[arr_clean > 0]
+        if valid_pixels.size > 100:
+            p2 = float(np.percentile(valid_pixels, 2))
+            p98 = float(np.percentile(valid_pixels, 98))
+            if p98 > p2:
+                scaled = (arr_clean - p2) / (p98 - p2) * 255.0
+                return np.clip(scaled, 0, 255).astype(np.uint8)
         scaled = (arr_clean - min_val) / (max_val - min_val) * 255.0
         return np.clip(scaled, 0, 255).astype(np.uint8)
     else:
