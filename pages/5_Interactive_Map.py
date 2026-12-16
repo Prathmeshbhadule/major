@@ -114,18 +114,18 @@ if show_live_s2:
             ok_ov, msg_ov, ov_data = _fetch_cached_india_overview_tiles()
             if ok_ov:
                 live_tiles_info = ov_data.get("tile_urls", {})
-                st.caption(f"🛰️ **Live GEE National Stream:** {msg_ov}")
+                st.caption(f"**Live GEE National Stream:** {msg_ov}")
             else:
-                st.caption(f"ℹ️ {msg_ov}")
+                st.caption(f"{msg_ov}")
     else:
         with st.spinner(f"Streaming live Sentinel-2 satellite imagery & WDPA boundaries for {region_choice}..."):
             bbox_tuple = tuple(reg_data["bbox"])
             ok_s2, msg_s2, s2_data = _fetch_cached_region_s2_tiles(bbox_tuple)
             if ok_s2:
                 live_tiles_info = s2_data.get("tile_urls", {})
-                st.caption(f"🛰️ **Live GEE Sentinel-2 Stream:** {msg_s2}")
+                st.caption(f"**Live GEE Sentinel-2 Stream:** {msg_s2}")
             else:
-                st.caption(f"ℹ️ Sentinel-2 stream note: {msg_s2}")
+                st.caption(f"Sentinel-2 stream note: {msg_s2}")
 
             if show_pa_boundaries:
                 ok_pa, msg_pa, pa_json_str = _fetch_cached_region_wdpa(bbox_tuple)
@@ -134,7 +134,7 @@ if show_live_s2:
 
 # Quick button to pull real Sentinel-2 GeoTIFFs for this region straight into Change Detection
 if not is_all_india:
-    if st.button(f"⚡ Fetch Real Sentinel-2 GeoTIFFs & Run Change Detection for {region_choice}", use_container_width=True):
+    if st.button(f"Fetch Real Sentinel-2 GeoTIFFs & Run Change Detection for {region_choice}", use_container_width=True):
         with st.spinner(f"Downloading 4-band Sentinel-2 GeoTIFFs for {region_choice}..."):
             gee_dl = GEEClient()
             bbox = reg_data["bbox"]

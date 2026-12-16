@@ -598,7 +598,7 @@ def apply_custom_theme():
                 --teal:          #2cdab3;
                 --teal-2:        #27dbab;
                 --cyan:          #21c5ed;
-                --grad-cta:      linear-gradient(135deg, #2cdab3 0%, #25cadd 55%, #21c5ed 100%);
+                --grad-cta:      linear-gradient(135deg, #059669 0%, #0d9488 55%, #0e7490 100%);
                 --amber:         #ae9550;
                 --moss:          #599e71;
                 --grad-accent:   linear-gradient(90deg, #ae9550 0%, #8e9b5f 45%, #599e71 100%);
@@ -1316,33 +1316,46 @@ def apply_custom_theme():
             div[data-testid="stSegmentedControl"] button[aria-pressed="true"],
             div[data-testid="stSegmentedControl"] button[aria-checked="true"] {
                 background: var(--grad-cta) !important;
-                color: #03130f !important;
+                color: #ffffff !important;
             }
             div[data-testid="stSegmentedControl"] button[aria-pressed="true"] *,
             div[data-testid="stSegmentedControl"] button[aria-checked="true"] * {
-                color: #03130f !important;
-                fill: #03130f !important;
+                color: #ffffff !important;
+                fill: #ffffff !important;
             }
 
-            /* Buttons (ForestUI Primary Gradient + Secondary Glass) */
+            /* Buttons (ForestUI Primary Emerald-Teal + Secondary Glass) */
             .stButton > button[kind="primary"],
-            .stFormSubmitButton > button[kind="primary"] {
+            .stFormSubmitButton > button[kind="primary"],
+            button[data-testid="stBaseButton-primary"],
+            button[data-testid="stBaseButton-primaryFormSubmit"] {
                 background: var(--grad-cta) !important;
-                color: #03130f !important;
-                border: none !important;
+                color: #ffffff !important;
+                border: 1px solid rgba(44, 218, 179, 0.35) !important;
                 border-radius: var(--radius-btn) !important;
                 font-family: 'JetBrains Mono', monospace !important;
                 font-size: 12px !important;
                 font-weight: 600 !important;
                 letter-spacing: 0.04em !important;
                 padding: 0.68rem 1.25rem !important;
-                box-shadow: 0 0 24px rgba(44, 218, 179, 0.35) !important;
+                box-shadow: 0 2px 12px rgba(13, 148, 136, 0.25) !important;
                 transition: transform 0.2s cubic-bezier(.2,.7,.2,1), box-shadow 0.25s !important;
             }
+            .stButton > button[kind="primary"] *,
+            .stButton > button[kind="primary"] p,
+            .stFormSubmitButton > button[kind="primary"] *,
+            .stFormSubmitButton > button[kind="primary"] p,
+            button[data-testid="stBaseButton-primary"] *,
+            button[data-testid="stBaseButton-primaryFormSubmit"] * {
+                color: #ffffff !important;
+                fill: #ffffff !important;
+            }
             .stButton > button[kind="primary"]:hover,
-            .stFormSubmitButton > button[kind="primary"]:hover {
-                transform: translateY(-2px) !important;
-                box-shadow: 0 6px 34px rgba(33, 197, 237, 0.55) !important;
+            .stFormSubmitButton > button[kind="primary"]:hover,
+            button[data-testid="stBaseButton-primary"]:hover,
+            button[data-testid="stBaseButton-primaryFormSubmit"]:hover {
+                transform: translateY(-1px) !important;
+                box-shadow: 0 4px 18px rgba(13, 148, 136, 0.40) !important;
             }
             .stButton > button:not([kind="primary"]),
             .stFormSubmitButton > button:not([kind="primary"]),

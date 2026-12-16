@@ -54,7 +54,7 @@ with c_fil3:
     st.markdown("<div style='padding-top: 28px;'>", unsafe_allow_html=True)
     csv_data = generate_alerts_csv(all_alerts)
     st.download_button(
-        "📥 Export All Alerts (CSV)",
+        "Export All Alerts (CSV)",
         data=csv_data,
         file_name="forestwatch_alerts.csv",
         mime="text/csv",
@@ -69,7 +69,7 @@ filtered_alerts = list_alerts(
 )
 
 # 3. Alerts Table
-st.subheader("📋 Alert Incident Registry")
+st.subheader("Alert Incident Registry")
 if filtered_alerts:
     df = pd.DataFrame(filtered_alerts)
     if "illegality_score" not in df.columns:
@@ -101,7 +101,7 @@ if filtered_alerts:
     st.markdown("---")
 
     # 4. Interactive Alert Inspector & Status Updater
-    st.subheader("🔍 Inspect & Update Alert Verification Status")
+    st.subheader("Inspect & Update Alert Verification Status")
     alert_ids = [a["alert_id"] for a in filtered_alerts]
     selected_id = st.selectbox("Select Alert to Inspect / Review", alert_ids)
     
@@ -147,7 +147,7 @@ if filtered_alerts:
                 index=["PENDING", "UNDER_REVIEW", "VERIFIED_LEGAL", "CONFIRMED_ANOMALY", "FALSE_POSITIVE"].index(current_status)
             )
 
-            if st.button("💾 Save Status Update", type="primary", use_container_width=True):
+            if st.button("Save Status Update", type="primary", use_container_width=True):
                 success = review_alert(selected_id, new_status)
                 if success:
                     st.success(f"Alert {selected_id} updated to '{new_status}'!")

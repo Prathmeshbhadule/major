@@ -40,10 +40,10 @@ render_sidebar()
 render_header("Satellite Data Acquisition", "Module 1: Pan-India Sentinel-2 Ingestion, Validation & Server-Side Screening")
 
 tab_upload, tab_samples, tab_gee, tab_india_scan = st.tabs([
-    "📤 Upload Local Imagery",
-    "📦 Bundled Demonstration Datasets",
-    "🛰️ Live Sentinel-2 Acquisition (Any India AOI)",
-    "🇮🇳 Pan-India State Screening (GEE)"
+    "Upload Local Imagery",
+    "Bundled Reference Datasets",
+    "Live Sentinel-2 Acquisition (Any India AOI)",
+    "Pan-India State Screening (GEE)"
 ])
 
 # ==========================================
@@ -61,18 +61,18 @@ with tab_upload:
     col_u1, col_u2 = st.columns(2)
 
     with col_u1:
-        st.markdown("#### 1️⃣ Earlier Image (Baseline)")
+        st.markdown("#### 1. Earlier Image (Baseline)")
         date_early = st.date_input("Acquisition Date (Earlier)", key="upload_date_early")
         file_early = st.file_uploader("Upload Earlier Image", type=["png", "jpg", "jpeg", "tif", "tiff"], key="uploader_early")
 
         if file_early is not None:
             summary_early = get_image_file_summary(file_early, file_early.name)
             if summary_early["is_valid"]:
-                st.success(f"✅ Valid image: {summary_early['width']}×{summary_early['height']} px | {summary_early['channels']} channels | {summary_early['format']}")
+                st.success(f"Valid image: {summary_early['width']}×{summary_early['height']} px | {summary_early['channels']} channels | {summary_early['format']}")
                 if summary_early["has_geospatial_metadata"]:
-                    st.info(f"🌐 Georeferenced: CRS={summary_early['crs']}")
+                    st.info(f"Georeferenced: CRS={summary_early['crs']}")
                 else:
-                    st.caption("ℹ️ Standard image (no embedded geospatial coordinates).")
+                    st.caption("Standard image (no embedded geospatial coordinates).")
 
                 try:
                     img_arr, _ = load_image_as_array(file_early)
@@ -82,21 +82,21 @@ with tab_upload:
                 except Exception as e:
                     st.warning(f"Preview unavailable: {str(e)}")
             else:
-                st.error(f"❌ {summary_early['status_message']}")
+                st.error(f"{summary_early['status_message']}")
 
     with col_u2:
-        st.markdown("#### 2️⃣ Later Image (Target)")
+        st.markdown("#### 2. Later Image (Target)")
         date_late = st.date_input("Acquisition Date (Later)", key="upload_date_late")
         file_late = st.file_uploader("Upload Later Image", type=["png", "jpg", "jpeg", "tif", "tiff"], key="uploader_late")
 
         if file_late is not None:
             summary_late = get_image_file_summary(file_late, file_late.name)
             if summary_late["is_valid"]:
-                st.success(f"✅ Valid image: {summary_late['width']}×{summary_late['height']} px | {summary_late['channels']} channels | {summary_late['format']}")
+                st.success(f"Valid image: {summary_late['width']}×{summary_late['height']} px | {summary_late['channels']} channels | {summary_late['format']}")
                 if summary_late["has_geospatial_metadata"]:
-                    st.info(f"🌐 Georeferenced: CRS={summary_late['crs']}")
+                    st.info(f"Georeferenced: CRS={summary_late['crs']}")
                 else:
-                    st.caption("ℹ️ Standard image (no embedded geospatial coordinates).")
+                    st.caption("Standard image (no embedded geospatial coordinates).")
 
                 try:
                     img_arr, _ = load_image_as_array(file_late)
@@ -106,11 +106,11 @@ with tab_upload:
                 except Exception as e:
                     st.warning(f"Preview unavailable: {str(e)}")
             else:
-                st.error(f"❌ {summary_late['status_message']}")
+                st.error(f"{summary_late['status_message']}")
 
     if file_early is not None and file_late is not None:
         st.markdown("<br>", unsafe_allow_html=True)
-        if st.button("➡️ Load Uploaded Images into Change Detection", type="primary", use_container_width=True):
+        if st.button("Load Uploaded Images into Change Detection", type="primary", use_container_width=True):
             with st.spinner("Processing image pair..."):
                 arr_early, meta_early = load_image_as_array(file_early)
                 arr_late, meta_late = load_image_as_array(file_late)
@@ -175,7 +175,7 @@ with tab_samples:
                 st.image(rgb_l, caption=f"Target: {selected_dataset['date_later']}", use_container_width=True)
 
         st.markdown("<br>", unsafe_allow_html=True)
-        if st.button("🚀 Load This Dataset into Change Detection", type="primary", use_container_width=True):
+        if st.button("Load This Dataset into Change Detection", type="primary", use_container_width=True):
             st.session_state["selected_dataset_id"] = selected_dataset["id"]
             st.session_state["loaded_early_array"] = arr_e
             st.session_state["loaded_late_array"] = arr_l
@@ -198,7 +198,7 @@ with tab_samples:
 # TAB 3: LIVE SENTINEL-2 (ANY INDIA REGION)
 # ==========================================
 with tab_gee:
-    st.markdown("### 🛰️ Sentinel-2 Surface Reflectance via Google Earth Engine (Pan-India)")
+    st.markdown("### Sentinel-2 Surface Reflectance via Google Earth Engine (Pan-India)")
     st.markdown("""
     Fetch real **Sentinel-2 MSI Level-2A (`COPERNICUS/S2_SR_HARMONIZED`)** cloud-masked 4-band composites
     (`Red`, `Green`, `Blue`, `NIR`) for **any forest region across India**.
@@ -206,9 +206,9 @@ with tab_gee:
 
     is_gee_ready, gee_msg, _ = check_gee_status()
     if is_gee_ready:
-        st.success(f"🟢 {gee_msg}")
+        st.success(f"{gee_msg}")
     else:
-        st.warning(f"🟡 {gee_msg}")
+        st.warning(f"{gee_msg}")
 
     aoi_mode = st.radio(
         "Area of Interest (AOI) Selection Mode",
@@ -272,7 +272,7 @@ with tab_gee:
         auto_scale = recommend_scale_for_bbox(selected_bbox)
         st.metric("Resolution", f"{auto_scale} m/px", help="Auto-selected to fit GEE single-request download limit")
 
-    if st.button("🛰️ Fetch Live Sentinel-2 Baseline & Target Imagery", type="primary", use_container_width=True):
+    if st.button("Fetch Live Sentinel-2 Baseline & Target Imagery", type="primary", use_container_width=True):
         if selected_bbox[0] >= selected_bbox[2] or selected_bbox[1] >= selected_bbox[3]:
             st.error("Invalid bounding box: Min Longitude/Latitude must be smaller than Max Longitude/Latitude.")
         else:
@@ -306,7 +306,7 @@ with tab_gee:
                             "meta_late": meta_l
                         }
                         st.success(
-                            f"✅ Downloaded {d1['metadata']['scene_count']} (T1) & {d2['metadata']['scene_count']} (T2) Sentinel-2 scenes! "
+                            f"Downloaded {d1['metadata']['scene_count']} (T1) & {d2['metadata']['scene_count']} (T2) Sentinel-2 scenes! "
                             "Ready in Change Detection."
                         )
                         c_prev1, c_prev2 = st.columns(2)
@@ -314,7 +314,7 @@ with tab_gee:
                             st.image(normalize_to_uint8(arr_e[:, :, :3]), caption=f"Live Sentinel-2 Baseline ({p1_start} to {p1_end})", use_container_width=True)
                         with c_prev2:
                             st.image(normalize_to_uint8(arr_l[:, :, :3]), caption=f"Live Sentinel-2 Target ({p2_start} to {p2_end})", use_container_width=True)
-                        if st.button("➡️ Run Change Detection on This Live Sentinel-2 Pair", type="primary", use_container_width=True, key="go_cd_live"):
+                        if st.button("Run Change Detection on This Live Sentinel-2 Pair", type="primary", use_container_width=True, key="go_cd_live"):
                             st.switch_page("pages/3_Change_Detection.py")
                     else:
                         st.error(f"GeoTIFF download failed: {dl1_msg} | {dl2_msg}")
@@ -324,7 +324,7 @@ with tab_gee:
 # TAB 4: PAN-INDIA STATE SCREENING (GEE)
 # ==========================================
 with tab_india_scan:
-    st.markdown("### 🇮🇳 Pan-India Server-Side Forest Disturbance Screening")
+    st.markdown("### Pan-India Server-Side Forest Disturbance Screening")
     st.markdown("""
     Instead of downloading hundreds of gigabytes of imagery, ForestGuard AI executes **dNDVI + Hansen Forest Mask (`treecover2000 >= 30%`)**
     directly on Google Earth Engine servers across Indian States and returns lightweight summary metrics.
@@ -346,7 +346,7 @@ with tab_india_scan:
     with c_sc3:
         sc_thresh = st.slider("dNDVI Screening Threshold", 0.10, 0.40, 0.20, 0.05)
 
-    if st.button("🚀 Run Pan-India GEE Server-Side Scan", type="primary", use_container_width=True):
+    if st.button("Run Pan-India GEE Server-Side Scan", type="primary", use_container_width=True):
         if not chosen_states:
             st.warning("Select at least one Indian state.")
         else:
@@ -364,7 +364,7 @@ with tab_india_scan:
                         st.success(scan_msg)
                         st.dataframe(df_scan, use_container_width=True, hide_index=True)
                         st.download_button(
-                            "📥 Export State Screening Summary (CSV)",
+                            "Export State Screening Summary (CSV)",
                             data=df_scan.to_csv(index=False),
                             file_name="india_state_screening.csv",
                             mime="text/csv"

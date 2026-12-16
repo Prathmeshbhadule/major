@@ -21,14 +21,14 @@ col_main, col_info = st.columns([3, 2])
 
 with col_main:
     st.markdown("""
-    ### 🌲 System Architecture & Operational Workflow
+    ### System Architecture & Operational Workflow
     **ForestGuard AI** implements an end-to-end autonomous decision-support pipeline structured across 6 core functional phases:
     
     $$\\text{Satellite Data} \\longrightarrow \\text{Change Detection} \\longrightarrow \\text{Alert Generation} \\longrightarrow \\text{Risk Prediction} \\longrightarrow \\text{Prevention Prioritization} \\longrightarrow \\text{Interactive GIS Dashboard}$$
 
     ---
 
-    ### 🛰️ Official Data Sources & Scientific Integration
+    ### Official Data Sources & Scientific Integration
 
     1. **Sentinel-2 Surface Reflectance Harmonized (ESA / Copernicus)**
        - Earth Engine Asset: `COPERNICUS/S2_SR_HARMONIZED`
@@ -55,7 +55,7 @@ with col_main:
 
     ---
 
-    ### 🔬 Core Algorithmic Formulations
+    ### Core Algorithmic Formulations
 
     #### 1. Normalized Difference Vegetation Index (NDVI)
     $$\\text{NDVI} = \\frac{\\text{NIR} (\\text{Band 8}) - \\text{Red} (\\text{Band 4})}{\\text{NIR} (\\text{Band 8}) + \\text{Red} (\\text{Band 4})}$$
@@ -73,7 +73,7 @@ with col_main:
 
 with col_info:
     st.markdown("""
-    ### 💻 Technology Stack
+    ### Technology Stack
     | Layer | Technology |
     | :--- | :--- |
     | **Language** | Python 3.11 |
@@ -89,7 +89,7 @@ with col_info:
 
     ---
 
-    ### ⚖️ Legal & Governance Protocol
+    ### Legal & Governance Protocol
     - **Academic Decision Support:** The system empowers conservation personnel with prioritized inspection targets. It does not automate punitive sanctions or dispatch armed enforcement.
     - **Indicator vs Criminal Determination:** Canopy loss indicates biophysical alteration; legal violation requires checking forestry concessions, land title records, and ground truth.
     - **Area Precision:** Physical area in hectares is computed exclusively through projected coordinate systems (UTM Zone 43N). Zero fabricated metrics are ever reported.

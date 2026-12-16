@@ -27,10 +27,10 @@ render_header("AI Risk Prediction & Prevention Prioritization", "Modules 5 & 6: 
 
 # Operational Mode Tabs
 tab_risk, tab_prio, tab_eval, tab_replay = st.tabs([
-    "📈 AI Risk Prediction",
-    "🎯 Prevention & Inspection Priorities",
-    "📊 Model Validation & Diagnostics",
-    "⏪ Simulated Historical Replay"
+    "AI Risk Prediction",
+    "Prevention & Inspection Priorities",
+    "Model Validation & Diagnostics",
+    "Simulated Historical Replay"
 ])
 
 # Load model metrics if available
@@ -49,7 +49,7 @@ df_prio = pd.read_csv(prio_csv) if os.path.exists(prio_csv) else pd.DataFrame()
 # TAB 1: AI RISK PREDICTION
 # ==========================================
 with tab_risk:
-    st.markdown("### 🌲 Predictive Forest Disturbance Risk Engine")
+    st.markdown("### Predictive Forest Disturbance Risk Engine")
     st.markdown("""
     The Random Forest risk prediction model evaluates historical deforestation drivers, canopy fragmentation,
     vegetation index baselines, and human access proxies to project **relative vulnerability to future canopy loss**.
@@ -70,7 +70,7 @@ with tab_risk:
     c_r1, c_r2 = st.columns([3, 2])
 
     with c_r1:
-        st.subheader("🗺️ Spatial Risk Tiers Overview")
+        st.subheader("Spatial Risk Tiers Overview")
         if not df_prio.empty:
             high_risk = len(df_prio[df_prio["predicted_risk_score"] >= 0.65])
             med_risk = len(df_prio[(df_prio["predicted_risk_score"] >= 0.35) & (df_prio["predicted_risk_score"] < 0.65)])
@@ -140,7 +140,7 @@ with tab_risk:
 # TAB 2: PREVENTION PRIORITIZATION
 # ==========================================
 with tab_prio:
-    st.markdown("### 🎯 Multi-Criteria Decision Analysis (MCDA) Prioritization")
+    st.markdown("### Multi-Criteria Decision Analysis (MCDA) Prioritization")
     st.markdown("""
     Ranks geographical monitoring cells for ground verification and proactive patrol planning
     based on normalized composite scoring:
@@ -154,7 +154,7 @@ with tab_prio:
         with c_f2:
             st.markdown("<div style='padding-top: 28px;'>", unsafe_allow_html=True)
             st.download_button(
-                "📥 Export Ranked Table (CSV)",
+                "Export Ranked Table (CSV)",
                 data=df_prio.to_csv(index=False),
                 file_name="prevention_priorities.csv",
                 mime="text/csv",
@@ -176,7 +176,7 @@ with tab_prio:
 
         st.markdown("""
         <div class="disclaimer-box">
-            <b>🛡️ Ranger Protocol Notice:</b> This ranking is designed to guide patrol routing and ground inspection frequency.
+            <b>Ranger Protocol Notice:</b> This ranking is designed to guide patrol routing and ground inspection frequency.
             It does NOT automatically dispatch personnel or initiate punitive actions without human verification.
         </div>
         """, unsafe_allow_html=True)
@@ -188,7 +188,7 @@ with tab_prio:
 # TAB 3: MODEL VALIDATION & DIAGNOSTICS
 # ==========================================
 with tab_eval:
-    st.markdown("### 📊 Empirical Model Validation & Diagnostic Charts")
+    st.markdown("### Empirical Model Validation & Diagnostic Charts")
     plot_file = "outputs/reports/model_evaluation.png"
     if os.path.exists(plot_file):
         st.image(plot_file, caption="Model Diagnostic Suite: Feature Importance, Benchmark Comparison, PR Curve, and Risk Calibration", use_container_width=True)
@@ -197,7 +197,7 @@ with tab_eval:
 
     rep_file = "outputs/reports/evaluation_summary.md"
     if os.path.exists(rep_file):
-        with st.expander("📖 View Full Markdown Evaluation Report", expanded=False):
+        with st.expander("View Full Markdown Evaluation Report", expanded=False):
             with open(rep_file, "r", encoding="utf-8") as f:
                 st.markdown(f.read())
 
@@ -206,7 +206,7 @@ with tab_eval:
 # TAB 4: SIMULATED HISTORICAL REPLAY
 # ==========================================
 with tab_replay:
-    st.markdown("### ⏪ Simulated Historical Replay Mode")
+    st.markdown("### Simulated Historical Replay Mode")
     st.markdown("""
     *Demonstration Mode:* Replays sequential bi-temporal observations over historical intervals to observe
     how alerts and risk patterns evolve over time across the study area.

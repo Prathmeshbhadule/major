@@ -107,7 +107,7 @@ with col_p2:
     else:
         num_channels = arr_early.shape[2] if arr_early is not None and arr_early.ndim >= 3 else 1
         if num_channels < 4:
-            st.warning("⚠️ Current active image has fewer than 4 bands. Multispectral NDVI requires Near-Infrared (Band 4+). Standard 3-band RGB cannot compute true NIR NDVI.")
+            st.warning("Current active image has fewer than 4 bands. Multispectral NDVI requires Near-Infrared (Band 4+). Standard 3-band RGB cannot compute true NIR NDVI.")
         ndvi_threshold = st.slider(
             "NDVI Drop Threshold (dNDVI)",
             min_value=0.05,
@@ -125,7 +125,7 @@ with col_p2:
 
 with col_p3:
     st.markdown("<div style='padding-top: 28px;'>", unsafe_allow_html=True)
-    run_btn = st.button("⚡ Run Analysis", type="primary", use_container_width=True)
+    run_btn = st.button("Run Analysis", type="primary", use_container_width=True)
     st.markdown("</div>", unsafe_allow_html=True)
 
 st.markdown("---")
@@ -151,7 +151,7 @@ if run_btn or st.session_state.get("current_analysis") is None:
             )
 
         if not res["success"]:
-            st.error(f"❌ Analysis failed: {res.get('error')}")
+            st.error(f"Analysis failed: {res.get('error')}")
         else:
             # Calculate physical area using geospatial metadata
             meta_source = active_meta.get("meta_early", {})
@@ -313,7 +313,7 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
     leg_sum = meta.get("legality_summary")
     leg_recs = meta.get("legality_records", [])
     if leg_sum and leg_recs:
-        st.subheader("⚖️ 5-Parameter Illegality Screening Breakdown")
+        st.subheader("5-Parameter Illegality Screening Breakdown")
         st.caption(
             "Combines (1) WDPA Protected-Area overlap, (2) ESA WorldCover forest/cropland context, "
             "(3) NASA FIRMS active fire exclusion, (4) Polygon clearing rectangularity, and "
@@ -333,7 +333,7 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
         st.dataframe(df_leg, use_container_width=True, hide_index=True)
 
     # Visual Inspection Panels
-    st.subheader("🖼️ Visual Comparison & Disturbance Maps")
+    st.subheader("Visual Comparison & Disturbance Maps")
     
     col_v1, col_v2, col_v3 = st.columns(3)
     with col_v1:
@@ -360,13 +360,13 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
     st.markdown("---")
 
     # Data Export Section
-    st.subheader("💾 Export Analysis Results & Reports")
+    st.subheader("Export Analysis Results & Reports")
     c_dl1, c_dl2, c_dl3, c_dl4 = st.columns(4)
 
     with c_dl1:
         mask_bytes = array_to_png_bytes(res["change_mask"])
         st.download_button(
-            "📥 Change Mask (PNG)",
+            "Change Mask (PNG)",
             data=mask_bytes,
             file_name=f"change_mask_{meta.get('analysis_id')}.png",
             mime="image/png",
@@ -376,7 +376,7 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
     with c_dl2:
         overlay_bytes = array_to_png_bytes(res["overlay_image"])
         st.download_button(
-            "📥 Highlight Overlay (PNG)",
+            "Highlight Overlay (PNG)",
             data=overlay_bytes,
             file_name=f"overlay_{meta.get('analysis_id')}.png",
             mime="image/png",
@@ -386,7 +386,7 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
     with c_dl3:
         csv_text = generate_change_results_csv(res, meta)
         st.download_button(
-            "📊 Results Summary (CSV)",
+            "Results Summary (CSV)",
             data=csv_text,
             file_name=f"results_{meta.get('analysis_id')}.csv",
             mime="text/csv",
@@ -396,7 +396,7 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
     with c_dl4:
         report_md = generate_summary_report_markdown(res, meta, alert)
         st.download_button(
-            "📄 Disturbance Report (MD)",
+            "Disturbance Report (MD)",
             data=report_md,
             file_name=f"report_{meta.get('analysis_id')}.md",
             mime="text/markdown",
