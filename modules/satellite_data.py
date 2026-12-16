@@ -27,11 +27,22 @@ except ImportError:
     HAS_GEE_PACKAGE = False
 
 
-def check_gee_status() -> Tuple[bool, str, Dict[str, Any]]:
+def _read_st_secret(key: str) -> Any:
+    """Safely reads an optional key from Streamlit secrets without failing outside Streamlit."""
+    try:
+        import streamlit as st
+        if hasattr(st, "secrets") and key in st.secrets:
+            return st.secrets[key]
+    except Exception:
+        return None
+    return None
+
+
+def initialize_gee_safely(project_override: Optional[str] = None) -> Tuple[bool, str, Dict[str, Any]]:
     """
-    Checks if Google Earth Engine (GEE) Python API is available and initialized.
-    Returns:
-        (is_ready, status_message, config_details)
+    Checks for explicit GEE credentials (Service Account JSON/file or local user OAuth file)
+    before calling ee.Initialize() so cloud containers without credentials never hang probing
+    instance metadata servers.
     """
     if not HAS_GEE_PACKAGE:
         return False, "The 'earthengine-api' package is not installed.", {
@@ -39,41 +50,95 @@ def check_gee_status() -> Tuple[bool, str, Dict[str, Any]]:
             "authenticated": False
         }
 
-    # Check for credentials or project configuration
-    ee_project = os.environ.get("EE_PROJECT_ID")
-    service_account = os.environ.get("EE_SERVICE_ACCOUNT")
-    key_file = os.environ.get("EE_PRIVATE_KEY_FILE")
+    ee_project = (
+        os.environ.get("EE_PROJECT_ID")
+        or _read_st_secret("EE_PROJECT_ID")
+        or project_override
+        or os.environ.get("GOOGLE_CLOUD_PROJECT")
+    )
+    service_account = os.environ.get("EE_SERVICE_ACCOUNT") or _read_st_secret("EE_SERVICE_ACCOUNT")
+    key_file = os.environ.get("EE_PRIVATE_KEY_FILE") or _read_st_secret("EE_PRIVATE_KEY_FILE")
+    key_json = os.environ.get("EE_PRIVATE_KEY_JSON") or _read_st_secret("EE_PRIVATE_KEY_JSON")
+
+    gee_sa_secret = _read_st_secret("gee_service_account")
+    if gee_sa_secret and not key_json:
+        try:
+            sa_dict = dict(gee_sa_secret)
+            service_account = service_account or sa_dict.get("client_email")
+            key_json = json.dumps(sa_dict)
+        except Exception:
+            pass
 
     try:
+        if service_account and key_json:
+            key_str = key_json if isinstance(key_json, str) else json.dumps(dict(key_json))
+            credentials = ee.ServiceAccountCredentials(service_account, key_data=key_str)
+            ee.Initialize(credentials, project=ee_project) if ee_project else ee.Initialize(credentials)
+            return True, "Google Earth Engine authenticated via Service Account.", {
+                "installed": True,
+                "authenticated": True,
+                "auth_method": "Service Account (JSON)",
+                "project": ee_project or "default"
+            }
+
         if service_account and key_file and os.path.exists(key_file):
             credentials = ee.ServiceAccountCredentials(service_account, key_file)
-            ee.Initialize(credentials, project=ee_project)
+            ee.Initialize(credentials, project=ee_project) if ee_project else ee.Initialize(credentials)
             return True, "Google Earth Engine authenticated via Service Account.", {
                 "installed": True,
                 "authenticated": True,
                 "auth_method": "Service Account",
-                "project": ee_project
-            }
-        else:
-            # Try default user credentials
-            ee.Initialize(project=ee_project) if ee_project else ee.Initialize()
-            return True, "Google Earth Engine initialized with default credentials.", {
-                "installed": True,
-                "authenticated": True,
-                "auth_method": "User Credentials",
                 "project": ee_project or "default"
             }
+
+        cred_path = ""
+        try:
+            cred_path = ee.oauth.get_credentials_path()
+        except Exception:
+            cred_path = os.path.expanduser("~/.config/earthengine/credentials")
+
+        gac_path = os.environ.get("GOOGLE_APPLICATION_CREDENTIALS")
+        has_user_creds = bool(cred_path and os.path.exists(cred_path))
+        has_gac = bool(gac_path and os.path.exists(gac_path))
+
+        if not has_user_creds and not has_gac:
+            return False, (
+                "Google Earth Engine credentials are not configured on this environment. "
+                "Running in OFFLINE / DEMO MODE (Local Upload & Bundled Reference Datasets remain active). "
+                "To enable live GEE in Streamlit Cloud, configure EE_PROJECT_ID, EE_SERVICE_ACCOUNT, and EE_PRIVATE_KEY_JSON in App Secrets."
+            ), {
+                "installed": True,
+                "authenticated": False,
+                "auth_method": "None"
+            }
+
+        ee.Initialize(project=ee_project) if ee_project else ee.Initialize()
+        return True, f"Google Earth Engine initialized with user credentials (Project: {ee_project or 'default'}).", {
+            "installed": True,
+            "authenticated": True,
+            "auth_method": "User Credentials",
+            "project": ee_project or "default"
+        }
     except Exception as e:
         logger.info("GEE not authenticated: %s", str(e))
         return False, (
-            "Google Earth Engine is not authenticated. "
+            f"Google Earth Engine is not authenticated ({str(e)}). "
             "Running in DEMO / MANUAL UPLOAD MODE. "
-            "To connect live Sentinel-2 data, configure EE_PROJECT_ID and run 'earthengine authenticate'."
+            "To connect live Sentinel-2 data, configure EE_PROJECT_ID and GEE credentials."
         ), {
             "installed": True,
             "authenticated": False,
             "error": str(e)
         }
+
+
+def check_gee_status() -> Tuple[bool, str, Dict[str, Any]]:
+    """
+    Checks if Google Earth Engine (GEE) Python API is available and initialized.
+    Returns:
+        (is_ready, status_message, config_details)
+    """
+    return initialize_gee_safely()
 
 
 def get_image_file_summary(file_or_path: Any, filename: str = "Uploaded Image") -> Dict[str, Any]:

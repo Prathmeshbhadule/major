@@ -21,6 +21,7 @@ import geopandas as gpd
 from shapely.geometry import shape
 
 from modules.india_regions import recommend_scale_for_bbox, get_realtime_comparison_windows
+from modules.satellite_data import initialize_gee_safely
 
 load_dotenv()
 
@@ -58,45 +59,17 @@ class GEEClient:
 
     def _authenticate(self) -> bool:
         """
-        Attempts GEE authentication using supported methods:
-        1. Service Account credentials from EE_SERVICE_ACCOUNT and EE_PRIVATE_KEY_FILE.
-        2. Default user authentication with EE_PROJECT_ID.
+        Attempts GEE authentication safely using Service Account secrets/files or
+        existing local OAuth credentials without hanging on cloud metadata probes.
         """
-        if not HAS_GEE:
-            self.is_authenticated = False
-            self.auth_message = "The 'earthengine-api' Python package is not installed."
-            return False
-
-        service_account = os.environ.get("EE_SERVICE_ACCOUNT")
-        key_file = os.environ.get("EE_PRIVATE_KEY_FILE")
-        project = self.project_id or os.environ.get("GOOGLE_CLOUD_PROJECT")
-
-        try:
-            if service_account and key_file and os.path.exists(key_file):
-                credentials = ee.ServiceAccountCredentials(service_account, key_file)
-                ee.Initialize(credentials, project=project)
-                self.is_authenticated = True
-                self.auth_message = f"Authenticated via Service Account with project: {project or 'default'}."
-                logger.info(self.auth_message)
-                return True
-            else:
-                if project:
-                    ee.Initialize(project=project)
-                else:
-                    ee.Initialize()
-                self.is_authenticated = True
-                self.auth_message = f"Authenticated via user credentials (Project: {project or 'default'})."
-                logger.info(self.auth_message)
-                return True
-        except Exception as e:
-            self.is_authenticated = False
-            self.auth_message = (
-                f"Google Earth Engine is not authenticated: {str(e)}. "
-                "Running in OFFLINE / DEMO REPLAY MODE. "
-                "To authenticate, configure EE_PROJECT_ID and run 'earthengine authenticate' in terminal."
-            )
+        ok, msg, _ = initialize_gee_safely(project_override=self.project_id)
+        self.is_authenticated = ok
+        self.auth_message = msg
+        if ok:
+            logger.info(self.auth_message)
+        else:
             logger.warning(self.auth_message)
-            return False
+        return ok
 
     @staticmethod
     def mask_s2_clouds_scl(image: Any) -> Any:
