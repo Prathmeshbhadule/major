@@ -12,7 +12,7 @@ from PIL import Image
 import numpy as np
 import geopandas as gpd
 
-from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header
+from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header, is_dark_theme
 from modules.satellite_data import (
     get_image_file_summary,
     check_gee_status,
@@ -141,14 +141,18 @@ with tab_samples:
         selected_name = st.selectbox("Select Demonstration Dataset", list(options.keys()))
         selected_dataset = options[selected_name]
 
+        dark = is_dark_theme()
+        title_col = "#e5eef5" if dark else "#111111"
+        body_col = "#8b97a6" if dark else "#374151"
+        dim_col = "#5c6877" if dark else "#6b7280"
         st.markdown(f"""
         <div class="gl-panel">
             <div class="gl-panel-label">Reference Dataset</div>
-            <h4 style="margin: 0 0 8px 0; color: #111111;">{selected_dataset['name']}</h4>
-            <p style="margin: 4px 0; color: #374151; font-size: 13.5px;"><b>Region:</b> {selected_dataset['region']}</p>
-            <p style="margin: 4px 0; color: #374151; font-size: 13.5px;"><b>Format:</b> {selected_dataset['format']} &nbsp;|&nbsp; <b>Resolution:</b> {selected_dataset['resolution']}</p>
-            <p style="margin: 4px 0; color: #374151; font-size: 13.5px;"><b>CRS:</b> {selected_dataset['crs']} &nbsp;|&nbsp; <b>Georeferenced:</b> {'Yes' if selected_dataset['is_georeferenced'] else 'No (Pixel Coordinates)'}</p>
-            <p style="margin: 6px 0 0 0; font-size: 13px; color: #6b7280;"><i>{selected_dataset['description']}</i></p>
+            <h4 style="margin: 0 0 8px 0; color: {title_col};">{selected_dataset['name']}</h4>
+            <p style="margin: 4px 0; color: {body_col}; font-size: 13.5px;"><b style="color:{title_col};">Region:</b> {selected_dataset['region']}</p>
+            <p style="margin: 4px 0; color: {body_col}; font-size: 13.5px;"><b style="color:{title_col};">Format:</b> {selected_dataset['format']} &nbsp;|&nbsp; <b style="color:{title_col};">Resolution:</b> {selected_dataset['resolution']}</p>
+            <p style="margin: 4px 0; color: {body_col}; font-size: 13.5px;"><b style="color:{title_col};">CRS:</b> {selected_dataset['crs']} &nbsp;|&nbsp; <b style="color:{title_col};">Georeferenced:</b> {'Yes' if selected_dataset['is_georeferenced'] else 'No (Pixel Coordinates)'}</p>
+            <p style="margin: 6px 0 0 0; font-size: 13px; color: {dim_col};"><i>{selected_dataset['description']}</i></p>
         </div>
         """, unsafe_allow_html=True)
 

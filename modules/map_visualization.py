@@ -48,7 +48,7 @@ def create_folium_map(
         tiles=None  # We will add custom layer control tiles below
     )
 
-    # 1. Base Tile Layers
+    # 1. Base Tile Layers (keyless providers — no API key required)
     folium.TileLayer(
         tiles="OpenStreetMap",
         name="Street Map (OpenStreetMap)",
@@ -57,16 +57,17 @@ def create_folium_map(
     ).add_to(m)
 
     folium.TileLayer(
-        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-        attr="Esri, Maxar, Earthstar Geographics, CNES/Airbus DS, USGS, AeroGRID, IGN, and the GIS User Community",
-        name="Satellite Imagery (Esri World)",
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        attr="Esri, HERE, Garmin, © OpenStreetMap contributors",
+        name="Dark Minimal (Esri Canvas)",
         overlay=False,
         control=True
     ).add_to(m)
 
     folium.TileLayer(
-        tiles="CartoDB positron",
-        name="Light Minimal (CartoDB)",
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+        attr="Esri, Maxar, Earthstar Geographics, CNES/Airbus DS, USGS, AeroGRID, IGN, and the GIS User Community",
+        name="Satellite Imagery (Esri World)",
         overlay=False,
         control=True
     ).add_to(m)

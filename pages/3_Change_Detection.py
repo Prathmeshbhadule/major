@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 
-from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header
+from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header, is_dark_theme
 from modules.change_detection import detect_rgb_difference, detect_ndvi_change
 from modules.area_calculation import calculate_affected_area
 from modules.alert_generation import evaluate_and_generate_alert
@@ -72,9 +72,10 @@ arr_late = st.session_state["loaded_late_array"]
 active_meta = st.session_state.get("active_dataset_metadata", {})
 
 # Metadata information banner
+_accent = "#2cdab3" if is_dark_theme() else "#10b981"
 st.markdown(f"""
 <div class="gl-panel" style="font-size: 13.5px;">
-    <b style="color: #10b981;">Active Target:</b> {active_meta.get('region_name', 'Monitoring Area')} &nbsp;|&nbsp;
+    <b style="color: {_accent};">Active Target:</b> {active_meta.get('region_name', 'Monitoring Area')} &nbsp;|&nbsp;
     <b>Baseline:</b> {active_meta.get('date_earlier', 'T1')} &nbsp;|&nbsp;
     <b>Target:</b> {active_meta.get('date_later', 'T2')} &nbsp;|&nbsp;
     <b>Source:</b> {active_meta.get('data_source', 'Satellite Imagery')} &nbsp;|&nbsp;
@@ -294,12 +295,16 @@ if st.session_state.get("current_analysis") and st.session_state["current_analys
     # Alert Banner if triggered
     if alert:
         sev = alert.get("severity", "LOW")
-        sev_color = "#dc2626" if sev == "HIGH" else ("#d97706" if sev == "MEDIUM" else "#2563eb")
+        if is_dark_theme():
+            sev_color = "#f87171" if sev == "HIGH" else ("#fbbf24" if sev == "MEDIUM" else "#21c5ed")
+        else:
+            sev_color = "#dc2626" if sev == "HIGH" else ("#d97706" if sev == "MEDIUM" else "#2563eb")
+        rec_color = "#2cdab3" if is_dark_theme() else "#10b981"
         st.markdown(f"""
         <div class="gl-panel" style="border-left: 4px solid {sev_color}; margin: 15px 0;">
             <b style="color: {sev_color}; font-size: 14.5px;">ALERT GENERATED: {alert.get('alert_id')} ({sev} SEVERITY)</b><br>
             <span style="font-size: 13px;">{alert.get('reason')}</span><br>
-            <span style="color: #10b981; font-size: 12px; font-weight: 600;">Recommended Action:</span>
+            <span style="color: {rec_color}; font-size: 12px; font-weight: 600;">Recommended Action:</span>
             <span style="font-size: 12px;">{alert.get('recommended_action')}</span>
         </div>
         """, unsafe_allow_html=True)

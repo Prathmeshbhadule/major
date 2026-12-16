@@ -1,400 +1,400 @@
 rank,zone_id,centroid_lat,centroid_lon,priority_score,priority_category,predicted_risk_score,recent_disturbance_ha,protected_area_overlap,recommended_action
-1,ZONE-0347,21.487499999999997,77.18249999999999,0.569,MEDIUM_PRIORITY,0.739,1.63,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-2,ZONE-0388,21.497500000000002,77.1875,0.55,MEDIUM_PRIORITY,0.9,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-3,ZONE-0360,21.487499999999997,77.24749999999999,0.545,MEDIUM_PRIORITY,0.888,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-4,ZONE-0021,21.4075,77.1525,0.542,MEDIUM_PRIORITY,0.881,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-5,ZONE-0041,21.4125,77.1525,0.54,MEDIUM_PRIORITY,0.874,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-6,ZONE-0387,21.497500000000002,77.18249999999999,0.536,MEDIUM_PRIORITY,0.865,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-7,ZONE-0281,21.472499999999993,77.1525,0.535,MEDIUM_PRIORITY,0.862,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-8,ZONE-0367,21.492499999999996,77.18249999999999,0.533,MEDIUM_PRIORITY,0.875,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-9,ZONE-0156,21.4375,77.22749999999999,0.519,MEDIUM_PRIORITY,0.897,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-10,ZONE-0371,21.492499999999996,77.2025,0.519,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-11,ZONE-0254,21.4625,77.2175,0.517,MEDIUM_PRIORITY,0.929,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-12,ZONE-0083,21.422500000000003,77.16250000000001,0.512,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-13,ZONE-0046,21.4125,77.17750000000001,0.512,MEDIUM_PRIORITY,0.843,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-14,ZONE-0320,21.477500000000006,77.24749999999999,0.511,MEDIUM_PRIORITY,0.803,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-15,ZONE-0227,21.457499999999996,77.18249999999999,0.511,MEDIUM_PRIORITY,0.914,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-16,ZONE-0398,21.497500000000002,77.2375,0.511,MEDIUM_PRIORITY,0.802,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-17,ZONE-0214,21.4525,77.2175,0.505,MEDIUM_PRIORITY,0.898,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-18,ZONE-0165,21.442499999999995,77.1725,0.503,MEDIUM_PRIORITY,0.855,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-19,ZONE-0375,21.492499999999996,77.2225,0.502,MEDIUM_PRIORITY,0.799,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-20,ZONE-0208,21.4525,77.1875,0.502,MEDIUM_PRIORITY,0.91,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-21,ZONE-0294,21.472499999999993,77.2175,0.5,MEDIUM_PRIORITY,0.868,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-22,ZONE-0076,21.4175,77.22749999999999,0.499,MEDIUM_PRIORITY,0.828,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-23,ZONE-0045,21.4125,77.1725,0.498,MEDIUM_PRIORITY,0.806,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-24,ZONE-0186,21.4475,77.17750000000001,0.498,MEDIUM_PRIORITY,0.862,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-25,ZONE-0049,21.4125,77.1925,0.497,MEDIUM_PRIORITY,0.805,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-26,ZONE-0161,21.442499999999995,77.1525,0.492,MEDIUM_PRIORITY,0.756,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-27,ZONE-0389,21.497500000000002,77.1925,0.491,MEDIUM_PRIORITY,0.752,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-28,ZONE-0172,21.442499999999995,77.20750000000001,0.486,MEDIUM_PRIORITY,0.887,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-29,ZONE-0336,21.4825,77.22749999999999,0.486,MEDIUM_PRIORITY,0.795,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-30,ZONE-0232,21.457499999999996,77.20750000000001,0.486,MEDIUM_PRIORITY,0.888,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-31,ZONE-0330,21.4825,77.1975,0.485,MEDIUM_PRIORITY,0.794,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-32,ZONE-0095,21.422500000000003,77.2225,0.482,MEDIUM_PRIORITY,0.804,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-33,ZONE-0234,21.457499999999996,77.2175,0.482,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-34,ZONE-0342,21.487499999999997,77.1575,0.479,MEDIUM_PRIORITY,0.741,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-35,ZONE-0272,21.4675,77.20750000000001,0.478,MEDIUM_PRIORITY,0.83,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-36,ZONE-0144,21.4375,77.1675,0.476,MEDIUM_PRIORITY,0.771,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-37,ZONE-0106,21.427499999999995,77.17750000000001,0.475,MEDIUM_PRIORITY,0.805,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-38,ZONE-0243,21.4625,77.16250000000001,0.473,MEDIUM_PRIORITY,0.745,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-39,ZONE-0182,21.4475,77.1575,0.472,MEDIUM_PRIORITY,0.723,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-40,ZONE-0029,21.4075,77.1925,0.471,MEDIUM_PRIORITY,0.722,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-41,ZONE-0348,21.487499999999997,77.1875,0.467,MEDIUM_PRIORITY,0.523,1.37,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-42,ZONE-0121,21.432499999999997,77.1525,0.464,MEDIUM_PRIORITY,0.685,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-43,ZONE-0354,21.487499999999997,77.2175,0.464,MEDIUM_PRIORITY,0.722,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-44,ZONE-0392,21.497500000000002,77.20750000000001,0.461,MEDIUM_PRIORITY,0.678,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-45,ZONE-0191,21.4475,77.2025,0.46,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-46,ZONE-0305,21.477500000000006,77.1725,0.459,MEDIUM_PRIORITY,0.746,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-47,ZONE-0310,21.477500000000006,77.1975,0.456,MEDIUM_PRIORITY,0.739,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-48,ZONE-0149,21.4375,77.1925,0.449,MEDIUM_PRIORITY,0.776,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-49,ZONE-0237,21.457499999999996,77.23249999999999,0.447,MEDIUM_PRIORITY,0.697,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-50,ZONE-0039,21.4075,77.24249999999998,0.446,MEDIUM_PRIORITY,0.859,0.0,Outside Designated Sanctuary,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-51,ZONE-0390,21.497500000000002,77.1975,0.443,MEDIUM_PRIORITY,0.633,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-52,ZONE-0111,21.427499999999995,77.2025,0.442,MEDIUM_PRIORITY,0.721,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-53,ZONE-0314,21.477500000000006,77.2175,0.439,MEDIUM_PRIORITY,0.697,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-54,ZONE-0009,21.402499999999993,77.1925,0.43,MEDIUM_PRIORITY,0.6,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-55,ZONE-0101,21.427499999999995,77.1525,0.422,MEDIUM_PRIORITY,0.58,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-56,ZONE-0060,21.4125,77.24749999999999,0.407,MEDIUM_PRIORITY,0.542,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-57,ZONE-0133,21.432499999999997,77.2125,0.405,MEDIUM_PRIORITY,0.648,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-58,ZONE-0283,21.472499999999993,77.16250000000001,0.399,MEDIUM_PRIORITY,0.56,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-59,ZONE-0257,21.4625,77.23249999999999,0.397,MEDIUM_PRIORITY,0.573,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-60,ZONE-0341,21.487499999999997,77.1525,0.392,MEDIUM_PRIORITY,0.505,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-61,ZONE-0063,21.4175,77.16250000000001,0.391,MEDIUM_PRIORITY,0.54,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-62,ZONE-0202,21.4525,77.1575,0.383,MEDIUM_PRIORITY,0.501,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-63,ZONE-0326,21.4825,77.17750000000001,0.382,MEDIUM_PRIORITY,0.384,1.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-64,ZONE-0344,21.487499999999997,77.1675,0.376,MEDIUM_PRIORITY,0.501,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-65,ZONE-0370,21.492499999999996,77.1975,0.375,MEDIUM_PRIORITY,0.48,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-66,ZONE-0103,21.427499999999995,77.16250000000001,0.371,MEDIUM_PRIORITY,0.489,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-67,ZONE-0277,21.4675,77.23249999999999,0.369,MEDIUM_PRIORITY,0.502,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-68,ZONE-0102,21.427499999999995,77.1575,0.365,MEDIUM_PRIORITY,0.457,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-69,ZONE-0001,21.402499999999993,77.1525,0.365,MEDIUM_PRIORITY,0.437,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-70,ZONE-0132,21.432499999999997,77.20750000000001,0.364,MEDIUM_PRIORITY,0.546,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-71,ZONE-0325,21.4825,77.1725,0.364,MEDIUM_PRIORITY,0.491,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-72,ZONE-0094,21.422500000000003,77.2175,0.363,MEDIUM_PRIORITY,0.507,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-73,ZONE-0068,21.4175,77.1875,0.363,MEDIUM_PRIORITY,0.489,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-74,ZONE-0386,21.497500000000002,77.17750000000001,0.361,MEDIUM_PRIORITY,0.428,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-75,ZONE-0223,21.457499999999996,77.16250000000001,0.36,MEDIUM_PRIORITY,0.461,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-76,ZONE-0372,21.492499999999996,77.20750000000001,0.36,MEDIUM_PRIORITY,0.444,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-77,ZONE-0052,21.4125,77.20750000000001,0.358,MEDIUM_PRIORITY,0.456,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-78,ZONE-0366,21.492499999999996,77.17750000000001,0.357,MEDIUM_PRIORITY,0.436,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-79,ZONE-0105,21.427499999999995,77.1725,0.357,MEDIUM_PRIORITY,0.492,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-80,ZONE-0381,21.497500000000002,77.1525,0.356,MEDIUM_PRIORITY,0.415,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-81,ZONE-0343,21.487499999999997,77.16250000000001,0.355,MEDIUM_PRIORITY,0.449,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-82,ZONE-0400,21.497500000000002,77.24749999999999,0.355,MEDIUM_PRIORITY,0.412,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-83,ZONE-0150,21.4375,77.1975,0.353,MEDIUM_PRIORITY,0.537,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-84,ZONE-0081,21.422500000000003,77.1525,0.352,MEDIUM_PRIORITY,0.406,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-85,ZONE-0023,21.4075,77.16250000000001,0.351,MEDIUM_PRIORITY,0.422,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-86,ZONE-0364,21.492499999999996,77.1675,0.351,MEDIUM_PRIORITY,0.371,0.33,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-87,ZONE-0313,21.477500000000006,77.2125,0.351,MEDIUM_PRIORITY,0.477,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-88,ZONE-0082,21.422500000000003,77.1575,0.351,MEDIUM_PRIORITY,0.421,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-89,ZONE-0246,21.4625,77.17750000000001,0.349,ROUTINE_MONITORING,0.49,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-90,ZONE-0177,21.442499999999995,77.23249999999999,0.348,ROUTINE_MONITORING,0.45,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-91,ZONE-0301,21.477500000000006,77.1525,0.348,ROUTINE_MONITORING,0.395,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-92,ZONE-0048,21.4125,77.1875,0.347,ROUTINE_MONITORING,0.43,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-93,ZONE-0002,21.402499999999993,77.1575,0.346,ROUTINE_MONITORING,0.391,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-94,ZONE-0323,21.4825,77.16250000000001,0.345,ROUTINE_MONITORING,0.424,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-95,ZONE-0179,21.442499999999995,77.24249999999998,0.345,ROUTINE_MONITORING,0.405,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-96,ZONE-0269,21.4675,77.1925,0.345,ROUTINE_MONITORING,0.499,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-97,ZONE-0051,21.4125,77.2025,0.344,ROUTINE_MONITORING,0.422,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-98,ZONE-0380,21.492499999999996,77.24749999999999,0.343,ROUTINE_MONITORING,0.383,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-99,ZONE-0003,21.402499999999993,77.16250000000001,0.342,ROUTINE_MONITORING,0.38,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-100,ZONE-0189,21.4475,77.1925,0.341,ROUTINE_MONITORING,0.526,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-101,ZONE-0026,21.4075,77.17750000000001,0.341,ROUTINE_MONITORING,0.397,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-102,ZONE-0163,21.442499999999995,77.16250000000001,0.34,ROUTINE_MONITORING,0.413,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-103,ZONE-0304,21.477500000000006,77.1675,0.34,ROUTINE_MONITORING,0.43,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-104,ZONE-0383,21.497500000000002,77.16250000000001,0.339,ROUTINE_MONITORING,0.372,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-105,ZONE-0070,21.4175,77.1975,0.339,ROUTINE_MONITORING,0.427,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-106,ZONE-0289,21.472499999999993,77.1925,0.338,ROUTINE_MONITORING,0.462,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-107,ZONE-0394,21.497500000000002,77.2175,0.336,ROUTINE_MONITORING,0.366,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-108,ZONE-0184,21.4475,77.1675,0.336,ROUTINE_MONITORING,0.42,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-109,ZONE-0011,21.402499999999993,77.2025,0.336,ROUTINE_MONITORING,0.366,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-110,ZONE-0171,21.442499999999995,77.2025,0.335,ROUTINE_MONITORING,0.51,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-111,ZONE-0120,21.427499999999995,77.24749999999999,0.334,ROUTINE_MONITORING,0.36,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-112,ZONE-0287,21.472499999999993,77.18249999999999,0.332,ROUTINE_MONITORING,0.448,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-113,ZONE-0005,21.402499999999993,77.1725,0.332,ROUTINE_MONITORING,0.354,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-114,ZONE-0241,21.4625,77.1525,0.332,ROUTINE_MONITORING,0.355,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-115,ZONE-0349,21.487499999999997,77.1925,0.331,ROUTINE_MONITORING,0.389,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-116,ZONE-0122,21.432499999999997,77.1575,0.331,ROUTINE_MONITORING,0.37,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-117,ZONE-0264,21.4675,77.1675,0.33,ROUTINE_MONITORING,0.406,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-118,ZONE-0013,21.402499999999993,77.2125,0.329,ROUTINE_MONITORING,0.348,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-119,ZONE-0125,21.432499999999997,77.1725,0.329,ROUTINE_MONITORING,0.422,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-120,ZONE-0074,21.4175,77.2175,0.329,ROUTINE_MONITORING,0.402,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-121,ZONE-0201,21.4525,77.1525,0.329,ROUTINE_MONITORING,0.348,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-122,ZONE-0321,21.4825,77.1525,0.329,ROUTINE_MONITORING,0.348,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-123,ZONE-0284,21.472499999999993,77.1675,0.328,ROUTINE_MONITORING,0.401,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-124,ZONE-0253,21.4625,77.2125,0.328,ROUTINE_MONITORING,0.474,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-125,ZONE-0298,21.472499999999993,77.2375,0.328,ROUTINE_MONITORING,0.383,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-126,ZONE-0282,21.472499999999993,77.1575,0.327,ROUTINE_MONITORING,0.361,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-127,ZONE-0173,21.442499999999995,77.2125,0.327,ROUTINE_MONITORING,0.471,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-128,ZONE-0382,21.497500000000002,77.1575,0.325,ROUTINE_MONITORING,0.337,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-129,ZONE-0352,21.487499999999997,77.20750000000001,0.325,ROUTINE_MONITORING,0.374,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-130,ZONE-0324,21.4825,77.1675,0.325,ROUTINE_MONITORING,0.393,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-131,ZONE-0225,21.457499999999996,77.1725,0.324,ROUTINE_MONITORING,0.409,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-132,ZONE-0222,21.457499999999996,77.1575,0.324,ROUTINE_MONITORING,0.354,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-133,ZONE-0346,21.487499999999997,77.17750000000001,0.324,ROUTINE_MONITORING,0.372,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-134,ZONE-0025,21.4075,77.1725,0.324,ROUTINE_MONITORING,0.353,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-135,ZONE-0183,21.4475,77.16250000000001,0.323,ROUTINE_MONITORING,0.369,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-136,ZONE-0299,21.472499999999993,77.24249999999998,0.323,ROUTINE_MONITORING,0.35,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-137,ZONE-0104,21.427499999999995,77.1675,0.323,ROUTINE_MONITORING,0.388,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-138,ZONE-0356,21.487499999999997,77.22749999999999,0.322,ROUTINE_MONITORING,0.367,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-139,ZONE-0157,21.4375,77.23249999999999,0.321,ROUTINE_MONITORING,0.384,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-140,ZONE-0369,21.492499999999996,77.1925,0.321,ROUTINE_MONITORING,0.347,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-141,ZONE-0030,21.4075,77.1975,0.321,ROUTINE_MONITORING,0.346,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-142,ZONE-0109,21.427499999999995,77.1925,0.321,ROUTINE_MONITORING,0.42,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-143,ZONE-0359,21.487499999999997,77.24249999999998,0.32,ROUTINE_MONITORING,0.343,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-144,ZONE-0345,21.487499999999997,77.1725,0.32,ROUTINE_MONITORING,0.362,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-145,ZONE-0363,21.492499999999996,77.16250000000001,0.317,MEDIUM_PRIORITY,0.285,0.33,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-146,ZONE-0329,21.4825,77.1925,0.317,ROUTINE_MONITORING,0.374,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-147,ZONE-0297,21.472499999999993,77.23249999999999,0.317,ROUTINE_MONITORING,0.372,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-148,ZONE-0073,21.4175,77.2125,0.316,ROUTINE_MONITORING,0.37,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-149,ZONE-0353,21.487499999999997,77.2125,0.316,ROUTINE_MONITORING,0.351,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-150,ZONE-0022,21.4075,77.1575,0.315,ROUTINE_MONITORING,0.332,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-151,ZONE-0181,21.4475,77.1525,0.315,ROUTINE_MONITORING,0.313,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-152,ZONE-0056,21.4125,77.22749999999999,0.315,ROUTINE_MONITORING,0.349,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-153,ZONE-0327,21.4825,77.18249999999999,0.315,ROUTINE_MONITORING,0.368,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-154,ZONE-0065,21.4175,77.1725,0.315,ROUTINE_MONITORING,0.368,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-155,ZONE-0066,21.4175,77.17750000000001,0.314,ROUTINE_MONITORING,0.365,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-156,ZONE-0044,21.4125,77.1675,0.314,ROUTINE_MONITORING,0.346,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-157,ZONE-0008,21.402499999999993,77.1875,0.314,ROUTINE_MONITORING,0.311,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-158,ZONE-0084,21.422500000000003,77.1675,0.313,ROUTINE_MONITORING,0.364,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-159,ZONE-0032,21.4075,77.20750000000001,0.313,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-160,ZONE-0242,21.4625,77.1575,0.313,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-161,ZONE-0331,21.4825,77.2025,0.313,ROUTINE_MONITORING,0.363,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-162,ZONE-0205,21.4525,77.1725,0.312,ROUTINE_MONITORING,0.378,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-163,ZONE-0198,21.4475,77.2375,0.312,ROUTINE_MONITORING,0.343,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-164,ZONE-0263,21.4675,77.16250000000001,0.312,ROUTINE_MONITORING,0.341,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-165,ZONE-0080,21.4175,77.24749999999999,0.312,ROUTINE_MONITORING,0.304,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-166,ZONE-0004,21.402499999999993,77.1675,0.311,ROUTINE_MONITORING,0.303,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-167,ZONE-0017,21.402499999999993,77.23249999999999,0.311,ROUTINE_MONITORING,0.302,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-168,ZONE-0240,21.457499999999996,77.24749999999999,0.31,ROUTINE_MONITORING,0.3,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-169,ZONE-0293,21.472499999999993,77.2125,0.31,ROUTINE_MONITORING,0.391,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-170,ZONE-0147,21.4375,77.18249999999999,0.31,ROUTINE_MONITORING,0.41,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-171,ZONE-0334,21.4825,77.2175,0.309,ROUTINE_MONITORING,0.352,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-172,ZONE-0271,21.4675,77.2025,0.309,ROUTINE_MONITORING,0.408,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-173,ZONE-0239,21.457499999999996,77.24249999999998,0.309,ROUTINE_MONITORING,0.315,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-174,ZONE-0015,21.402499999999993,77.2225,0.309,ROUTINE_MONITORING,0.297,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-175,ZONE-0261,21.4675,77.1525,0.308,ROUTINE_MONITORING,0.294,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-176,ZONE-0174,21.442499999999995,77.2175,0.308,ROUTINE_MONITORING,0.605,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-177,ZONE-0053,21.4125,77.2125,0.308,ROUTINE_MONITORING,0.332,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-178,ZONE-0014,21.402499999999993,77.2175,0.307,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-179,ZONE-0016,21.402499999999993,77.22749999999999,0.306,ROUTINE_MONITORING,0.29,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-180,ZONE-0143,21.4375,77.16250000000001,0.306,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-181,ZONE-0038,21.4075,77.2375,0.305,ROUTINE_MONITORING,0.307,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-182,ZONE-0162,21.442499999999995,77.1575,0.305,ROUTINE_MONITORING,0.305,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-183,ZONE-0195,21.4475,77.2225,0.304,ROUTINE_MONITORING,0.378,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-184,ZONE-0280,21.4675,77.24749999999999,0.302,ROUTINE_MONITORING,0.28,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-185,ZONE-0306,21.477500000000006,77.17750000000001,0.302,ROUTINE_MONITORING,0.353,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-186,ZONE-0024,21.4075,77.1675,0.302,ROUTINE_MONITORING,0.298,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-187,ZONE-0265,21.4675,77.1725,0.301,ROUTINE_MONITORING,0.351,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-188,ZONE-0215,21.4525,77.2225,0.301,ROUTINE_MONITORING,0.37,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-189,ZONE-0055,21.4125,77.2225,0.3,ROUTINE_MONITORING,0.313,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-190,ZONE-0309,21.477500000000006,77.1925,0.299,ROUTINE_MONITORING,0.345,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-191,ZONE-0396,21.497500000000002,77.22749999999999,0.298,ROUTINE_MONITORING,0.27,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-192,ZONE-0399,21.497500000000002,77.24249999999998,0.298,ROUTINE_MONITORING,0.269,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-193,ZONE-0031,21.4075,77.2025,0.298,ROUTINE_MONITORING,0.288,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-194,ZONE-0303,21.477500000000006,77.16250000000001,0.297,ROUTINE_MONITORING,0.305,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-195,ZONE-0176,21.442499999999995,77.22749999999999,0.297,ROUTINE_MONITORING,0.34,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-196,ZONE-0012,21.402499999999993,77.20750000000001,0.296,ROUTINE_MONITORING,0.266,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-197,ZONE-0085,21.422500000000003,77.1725,0.296,ROUTINE_MONITORING,0.338,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-198,ZONE-0054,21.4125,77.2175,0.295,ROUTINE_MONITORING,0.299,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-199,ZONE-0067,21.4175,77.18249999999999,0.295,ROUTINE_MONITORING,0.319,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-200,ZONE-0351,21.487499999999997,77.2025,0.295,ROUTINE_MONITORING,0.3,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-201,ZONE-0258,21.4625,77.2375,0.294,ROUTINE_MONITORING,0.298,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-202,ZONE-0385,21.497500000000002,77.1725,0.294,ROUTINE_MONITORING,0.259,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-203,ZONE-0061,21.4175,77.1525,0.294,ROUTINE_MONITORING,0.26,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-204,ZONE-0316,21.477500000000006,77.22749999999999,0.293,ROUTINE_MONITORING,0.33,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-205,ZONE-0142,21.4375,77.1575,0.293,ROUTINE_MONITORING,0.275,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-206,ZONE-0236,21.457499999999996,77.22749999999999,0.293,ROUTINE_MONITORING,0.332,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-207,ZONE-0155,21.4375,77.2225,0.292,ROUTINE_MONITORING,0.546,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-208,ZONE-0374,21.492499999999996,77.2175,0.291,ROUTINE_MONITORING,0.271,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-209,ZONE-0087,21.422500000000003,77.18249999999999,0.291,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-210,ZONE-0279,21.4675,77.24249999999998,0.291,ROUTINE_MONITORING,0.27,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-211,ZONE-0151,21.4375,77.2025,0.29,ROUTINE_MONITORING,0.38,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-212,ZONE-0010,21.402499999999993,77.1975,0.29,ROUTINE_MONITORING,0.25,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-213,ZONE-0040,21.4075,77.24749999999999,0.29,ROUTINE_MONITORING,0.251,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-214,ZONE-0037,21.4075,77.23249999999999,0.289,ROUTINE_MONITORING,0.266,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-215,ZONE-0078,21.4175,77.2375,0.288,ROUTINE_MONITORING,0.282,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-216,ZONE-0302,21.477500000000006,77.1575,0.287,ROUTINE_MONITORING,0.261,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-217,ZONE-0328,21.4825,77.1875,0.287,ROUTINE_MONITORING,0.299,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-218,ZONE-0058,21.4125,77.2375,0.286,ROUTINE_MONITORING,0.478,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-219,ZONE-0219,21.4525,77.24249999999998,0.286,ROUTINE_MONITORING,0.259,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-220,ZONE-0224,21.457499999999996,77.1675,0.285,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-221,ZONE-0235,21.457499999999996,77.2225,0.283,ROUTINE_MONITORING,0.324,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-222,ZONE-0231,21.457499999999996,77.2025,0.282,ROUTINE_MONITORING,0.377,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-223,ZONE-0007,21.402499999999993,77.18249999999999,0.282,ROUTINE_MONITORING,0.23,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-224,ZONE-0378,21.492499999999996,77.2375,0.282,ROUTINE_MONITORING,0.248,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-225,ZONE-0318,21.477500000000006,77.2375,0.281,ROUTINE_MONITORING,0.264,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-226,ZONE-0096,21.422500000000003,77.22749999999999,0.281,ROUTINE_MONITORING,0.302,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-227,ZONE-0134,21.432499999999997,77.2175,0.281,ROUTINE_MONITORING,0.339,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-228,ZONE-0259,21.4625,77.24249999999998,0.281,ROUTINE_MONITORING,0.245,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-229,ZONE-0047,21.4125,77.18249999999999,0.28,ROUTINE_MONITORING,0.262,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-230,ZONE-0290,21.472499999999993,77.1975,0.28,ROUTINE_MONITORING,0.316,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-231,ZONE-0145,21.4375,77.1725,0.28,ROUTINE_MONITORING,0.299,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-232,ZONE-0210,21.4525,77.1975,0.28,ROUTINE_MONITORING,0.392,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-233,ZONE-0064,21.4175,77.1675,0.28,ROUTINE_MONITORING,0.28,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-234,ZONE-0160,21.4375,77.24749999999999,0.279,ROUTINE_MONITORING,0.223,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-235,ZONE-0140,21.432499999999997,77.24749999999999,0.279,ROUTINE_MONITORING,0.223,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-236,ZONE-0100,21.422500000000003,77.24749999999999,0.279,ROUTINE_MONITORING,0.223,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-237,ZONE-0193,21.4475,77.2125,0.278,ROUTINE_MONITORING,0.35,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-238,ZONE-0097,21.422500000000003,77.23249999999999,0.278,ROUTINE_MONITORING,0.276,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-239,ZONE-0391,21.497500000000002,77.2025,0.278,ROUTINE_MONITORING,0.22,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-240,ZONE-0192,21.4475,77.20750000000001,0.277,ROUTINE_MONITORING,0.364,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-241,ZONE-0043,21.4125,77.16250000000001,0.277,ROUTINE_MONITORING,0.254,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-242,ZONE-0093,21.422500000000003,77.2125,0.277,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-243,ZONE-0248,21.4625,77.1875,0.276,ROUTINE_MONITORING,0.343,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-244,ZONE-0164,21.442499999999995,77.1675,0.275,ROUTINE_MONITORING,0.267,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-245,ZONE-0130,21.432499999999997,77.1975,0.275,ROUTINE_MONITORING,0.324,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-246,ZONE-0114,21.427499999999995,77.2175,0.275,ROUTINE_MONITORING,0.305,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-247,ZONE-0373,21.492499999999996,77.2125,0.274,ROUTINE_MONITORING,0.228,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-248,ZONE-0266,21.4675,77.17750000000001,0.274,ROUTINE_MONITORING,0.302,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-249,ZONE-0092,21.422500000000003,77.20750000000001,0.273,ROUTINE_MONITORING,0.28,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-250,ZONE-0335,21.4825,77.2225,0.273,ROUTINE_MONITORING,0.264,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-251,ZONE-0307,21.477500000000006,77.18249999999999,0.272,ROUTINE_MONITORING,0.279,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-252,ZONE-0062,21.4175,77.1575,0.271,ROUTINE_MONITORING,0.222,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-253,ZONE-0228,21.457499999999996,77.1875,0.271,ROUTINE_MONITORING,0.331,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-254,ZONE-0285,21.472499999999993,77.1725,0.271,ROUTINE_MONITORING,0.276,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-255,ZONE-0291,21.472499999999993,77.2025,0.271,ROUTINE_MONITORING,0.295,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-256,ZONE-0027,21.4075,77.18249999999999,0.27,ROUTINE_MONITORING,0.219,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-257,ZONE-0107,21.427499999999995,77.18249999999999,0.27,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-258,ZONE-0311,21.477500000000006,77.2025,0.269,ROUTINE_MONITORING,0.27,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-259,ZONE-0296,21.472499999999993,77.22749999999999,0.269,ROUTINE_MONITORING,0.271,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-260,ZONE-0322,21.4825,77.1575,0.269,ROUTINE_MONITORING,0.215,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-261,ZONE-0267,21.4675,77.18249999999999,0.269,ROUTINE_MONITORING,0.307,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-262,ZONE-0019,21.402499999999993,77.24249999999998,0.268,ROUTINE_MONITORING,0.396,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-263,ZONE-0250,21.4625,77.1975,0.268,ROUTINE_MONITORING,0.323,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-264,ZONE-0135,21.432499999999997,77.2225,0.268,ROUTINE_MONITORING,0.288,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-265,ZONE-0131,21.432499999999997,77.2025,0.268,ROUTINE_MONITORING,0.306,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-266,ZONE-0141,21.4375,77.1525,0.267,ROUTINE_MONITORING,0.192,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-267,ZONE-0319,21.477500000000006,77.24249999999998,0.267,ROUTINE_MONITORING,0.211,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-268,ZONE-0006,21.402499999999993,77.17750000000001,0.267,ROUTINE_MONITORING,0.192,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-269,ZONE-0028,21.4075,77.1875,0.267,ROUTINE_MONITORING,0.212,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-270,ZONE-0148,21.4375,77.1875,0.267,MEDIUM_PRIORITY,0.237,0.56,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-271,ZONE-0233,21.457499999999996,77.2125,0.266,ROUTINE_MONITORING,0.319,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-272,ZONE-0221,21.457499999999996,77.1525,0.266,ROUTINE_MONITORING,0.19,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-273,ZONE-0333,21.4825,77.2125,0.266,ROUTINE_MONITORING,0.246,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-274,ZONE-0153,21.4375,77.2125,0.266,ROUTINE_MONITORING,0.319,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-275,ZONE-0069,21.4175,77.1925,0.266,ROUTINE_MONITORING,0.245,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-276,ZONE-0108,21.427499999999995,77.1875,0.265,ROUTINE_MONITORING,0.279,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-277,ZONE-0185,21.4475,77.1725,0.265,ROUTINE_MONITORING,0.261,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-278,ZONE-0332,21.4825,77.20750000000001,0.265,ROUTINE_MONITORING,0.242,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-279,ZONE-0308,21.477500000000006,77.1875,0.265,ROUTINE_MONITORING,0.262,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-280,ZONE-0190,21.4475,77.1975,0.264,ROUTINE_MONITORING,0.35,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-281,ZONE-0252,21.4625,77.20750000000001,0.264,ROUTINE_MONITORING,0.314,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-282,ZONE-0312,21.477500000000006,77.20750000000001,0.264,ROUTINE_MONITORING,0.258,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-283,ZONE-0075,21.4175,77.2225,0.263,ROUTINE_MONITORING,0.238,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-284,ZONE-0273,21.4675,77.2125,0.263,ROUTINE_MONITORING,0.293,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-285,ZONE-0115,21.427499999999995,77.2225,0.262,ROUTINE_MONITORING,0.271,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-286,ZONE-0167,21.442499999999995,77.18249999999999,0.261,ROUTINE_MONITORING,0.287,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-287,ZONE-0393,21.497500000000002,77.2125,0.261,ROUTINE_MONITORING,0.177,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-288,ZONE-0274,21.4675,77.2175,0.261,ROUTINE_MONITORING,0.288,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-289,ZONE-0178,21.442499999999995,77.2375,0.26,ROUTINE_MONITORING,0.211,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-290,ZONE-0057,21.4125,77.23249999999999,0.258,ROUTINE_MONITORING,0.206,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-291,ZONE-0251,21.4625,77.2025,0.257,ROUTINE_MONITORING,0.297,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-292,ZONE-0089,21.422500000000003,77.1925,0.257,ROUTINE_MONITORING,0.242,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-293,ZONE-0050,21.4125,77.1975,0.256,ROUTINE_MONITORING,0.203,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-294,ZONE-0123,21.432499999999997,77.16250000000001,0.255,ROUTINE_MONITORING,0.2,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-295,ZONE-0288,21.472499999999993,77.1875,0.254,ROUTINE_MONITORING,0.253,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-296,ZONE-0138,21.432499999999997,77.2375,0.254,ROUTINE_MONITORING,0.198,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-297,ZONE-0168,21.442499999999995,77.1875,0.254,MEDIUM_PRIORITY,0.206,0.56,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
-298,ZONE-0200,21.4475,77.24749999999999,0.254,ROUTINE_MONITORING,0.159,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-299,ZONE-0238,21.457499999999996,77.2375,0.252,ROUTINE_MONITORING,0.192,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-300,ZONE-0220,21.4525,77.24749999999999,0.251,ROUTINE_MONITORING,0.153,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-301,ZONE-0361,21.492499999999996,77.1525,0.251,ROUTINE_MONITORING,0.152,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-302,ZONE-0212,21.4525,77.20750000000001,0.25,ROUTINE_MONITORING,0.297,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-303,ZONE-0086,21.422500000000003,77.17750000000001,0.25,ROUTINE_MONITORING,0.224,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-304,ZONE-0113,21.427499999999995,77.2125,0.25,ROUTINE_MONITORING,0.243,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-305,ZONE-0034,21.4075,77.2175,0.249,ROUTINE_MONITORING,0.167,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-306,ZONE-0110,21.427499999999995,77.1975,0.249,ROUTINE_MONITORING,0.239,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-307,ZONE-0018,21.402499999999993,77.2375,0.249,ROUTINE_MONITORING,0.147,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-308,ZONE-0088,21.422500000000003,77.1875,0.249,ROUTINE_MONITORING,0.222,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-309,ZONE-0355,21.487499999999997,77.2225,0.248,ROUTINE_MONITORING,0.181,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-310,ZONE-0365,21.492499999999996,77.1725,0.248,ROUTINE_MONITORING,0.164,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-311,ZONE-0217,21.4525,77.23249999999999,0.248,ROUTINE_MONITORING,0.2,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-312,ZONE-0077,21.4175,77.23249999999999,0.247,ROUTINE_MONITORING,0.198,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-313,ZONE-0128,21.432499999999997,77.1875,0.247,ROUTINE_MONITORING,0.254,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-314,ZONE-0245,21.4625,77.1725,0.247,ROUTINE_MONITORING,0.215,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-315,ZONE-0262,21.4675,77.1575,0.245,ROUTINE_MONITORING,0.156,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-316,ZONE-0337,21.4825,77.23249999999999,0.245,ROUTINE_MONITORING,0.194,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-317,ZONE-0194,21.4475,77.2175,0.245,ROUTINE_MONITORING,0.248,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-318,ZONE-0090,21.422500000000003,77.1975,0.243,ROUTINE_MONITORING,0.207,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-319,ZONE-0213,21.4525,77.2125,0.242,ROUTINE_MONITORING,0.258,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-320,ZONE-0175,21.442499999999995,77.2225,0.242,ROUTINE_MONITORING,0.221,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-321,ZONE-0368,21.492499999999996,77.1875,0.242,ROUTINE_MONITORING,0.148,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-322,ZONE-0196,21.4475,77.22749999999999,0.241,ROUTINE_MONITORING,0.201,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-323,ZONE-0072,21.4175,77.20750000000001,0.241,ROUTINE_MONITORING,0.182,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-324,ZONE-0278,21.4675,77.2375,0.24,ROUTINE_MONITORING,0.162,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-325,ZONE-0268,21.4675,77.1875,0.24,ROUTINE_MONITORING,0.235,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-326,ZONE-0270,21.4675,77.1975,0.24,ROUTINE_MONITORING,0.235,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-327,ZONE-0249,21.4625,77.1925,0.24,ROUTINE_MONITORING,0.254,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-328,ZONE-0209,21.4525,77.1925,0.239,ROUTINE_MONITORING,0.269,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-329,ZONE-0119,21.427499999999995,77.24249999999998,0.239,ROUTINE_MONITORING,0.14,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-330,ZONE-0300,21.472499999999993,77.24749999999999,0.237,ROUTINE_MONITORING,0.118,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-331,ZONE-0340,21.4825,77.24749999999999,0.237,ROUTINE_MONITORING,0.118,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-332,ZONE-0152,21.4375,77.20750000000001,0.237,ROUTINE_MONITORING,0.246,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-333,ZONE-0376,21.492499999999996,77.22749999999999,0.236,ROUTINE_MONITORING,0.133,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-334,ZONE-0362,21.492499999999996,77.1575,0.236,ROUTINE_MONITORING,0.134,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-335,ZONE-0216,21.4525,77.22749999999999,0.235,ROUTINE_MONITORING,0.187,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-336,ZONE-0379,21.492499999999996,77.24249999999998,0.234,ROUTINE_MONITORING,0.128,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-337,ZONE-0042,21.4125,77.1575,0.233,ROUTINE_MONITORING,0.125,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-338,ZONE-0275,21.4675,77.2225,0.232,ROUTINE_MONITORING,0.196,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-339,ZONE-0197,21.4475,77.23249999999999,0.231,ROUTINE_MONITORING,0.157,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-340,ZONE-0091,21.422500000000003,77.2025,0.229,ROUTINE_MONITORING,0.17,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-341,ZONE-0315,21.477500000000006,77.2225,0.229,ROUTINE_MONITORING,0.172,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-342,ZONE-0350,21.487499999999997,77.1975,0.229,ROUTINE_MONITORING,0.135,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-343,ZONE-0256,21.4625,77.22749999999999,0.229,ROUTINE_MONITORING,0.172,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-344,ZONE-0384,21.497500000000002,77.1675,0.228,ROUTINE_MONITORING,0.095,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-345,ZONE-0112,21.427499999999995,77.20750000000001,0.227,ROUTINE_MONITORING,0.185,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-346,ZONE-0286,21.472499999999993,77.17750000000001,0.227,ROUTINE_MONITORING,0.184,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-347,ZONE-0395,21.497500000000002,77.2225,0.226,ROUTINE_MONITORING,0.089,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-348,ZONE-0154,21.4375,77.2175,0.225,ROUTINE_MONITORING,0.397,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-349,ZONE-0357,21.487499999999997,77.23249999999999,0.225,ROUTINE_MONITORING,0.125,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-350,ZONE-0226,21.457499999999996,77.17750000000001,0.224,ROUTINE_MONITORING,0.177,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-351,ZONE-0338,21.4825,77.2375,0.224,ROUTINE_MONITORING,0.121,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-352,ZONE-0199,21.4475,77.24249999999998,0.224,ROUTINE_MONITORING,0.104,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-353,ZONE-0292,21.472499999999993,77.20750000000001,0.223,ROUTINE_MONITORING,0.174,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-354,ZONE-0207,21.4525,77.18249999999999,0.223,ROUTINE_MONITORING,0.194,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-355,ZONE-0204,21.4525,77.1675,0.223,ROUTINE_MONITORING,0.137,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-356,ZONE-0116,21.427499999999995,77.22749999999999,0.223,ROUTINE_MONITORING,0.156,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-357,ZONE-0397,21.497500000000002,77.23249999999999,0.221,ROUTINE_MONITORING,0.077,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-358,ZONE-0033,21.4075,77.2125,0.221,ROUTINE_MONITORING,0.097,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-359,ZONE-0377,21.492499999999996,77.23249999999999,0.22,ROUTINE_MONITORING,0.093,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-360,ZONE-0158,21.4375,77.2375,0.22,ROUTINE_MONITORING,0.113,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-361,ZONE-0036,21.4075,77.22749999999999,0.219,ROUTINE_MONITORING,0.092,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-362,ZONE-0244,21.4625,77.1675,0.219,ROUTINE_MONITORING,0.127,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-363,ZONE-0188,21.4475,77.1875,0.218,ROUTINE_MONITORING,0.199,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-364,ZONE-0230,21.457499999999996,77.1975,0.215,ROUTINE_MONITORING,0.211,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-365,ZONE-0137,21.432499999999997,77.23249999999999,0.214,ROUTINE_MONITORING,0.115,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-366,ZONE-0260,21.4625,77.24749999999999,0.214,ROUTINE_MONITORING,0.059,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-367,ZONE-0218,21.4525,77.2375,0.214,ROUTINE_MONITORING,0.098,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-368,ZONE-0339,21.4825,77.24249999999998,0.214,ROUTINE_MONITORING,0.078,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-369,ZONE-0098,21.422500000000003,77.2375,0.211,ROUTINE_MONITORING,0.09,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-370,ZONE-0203,21.4525,77.16250000000001,0.211,ROUTINE_MONITORING,0.089,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-371,ZONE-0170,21.442499999999995,77.1975,0.21,ROUTINE_MONITORING,0.198,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-372,ZONE-0071,21.4175,77.2025,0.209,ROUTINE_MONITORING,0.102,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-373,ZONE-0124,21.432499999999997,77.1675,0.208,ROUTINE_MONITORING,0.1,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-374,ZONE-0206,21.4525,77.17750000000001,0.208,ROUTINE_MONITORING,0.138,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-375,ZONE-0180,21.442499999999995,77.24749999999999,0.207,ROUTINE_MONITORING,0.043,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-376,ZONE-0127,21.432499999999997,77.18249999999999,0.207,ROUTINE_MONITORING,0.154,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-377,ZONE-0166,21.442499999999995,77.17750000000001,0.206,ROUTINE_MONITORING,0.131,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-378,ZONE-0211,21.4525,77.2025,0.205,ROUTINE_MONITORING,0.204,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-379,ZONE-0035,21.4075,77.2225,0.205,ROUTINE_MONITORING,0.056,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-380,ZONE-0146,21.4375,77.17750000000001,0.204,ROUTINE_MONITORING,0.128,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-381,ZONE-0099,21.422500000000003,77.24249999999998,0.203,ROUTINE_MONITORING,0.052,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-382,ZONE-0247,21.4625,77.18249999999999,0.202,ROUTINE_MONITORING,0.141,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-383,ZONE-0295,21.472499999999993,77.2225,0.197,ROUTINE_MONITORING,0.11,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-384,ZONE-0187,21.4475,77.18249999999999,0.197,ROUTINE_MONITORING,0.127,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+1,ZONE-0254,21.4625,77.2175,0.801,HIGH_PRIORITY,0.929,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+2,ZONE-0214,21.4525,77.2175,0.789,HIGH_PRIORITY,0.898,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+3,ZONE-0232,21.457499999999996,77.20750000000001,0.77,HIGH_PRIORITY,0.888,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+4,ZONE-0172,21.442499999999995,77.20750000000001,0.769,HIGH_PRIORITY,0.887,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+5,ZONE-0234,21.457499999999996,77.2175,0.766,HIGH_PRIORITY,0.841,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+6,ZONE-0149,21.4375,77.1925,0.749,HIGH_PRIORITY,0.776,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+7,ZONE-0150,21.4375,77.1975,0.653,HIGH_PRIORITY,0.537,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+8,ZONE-0189,21.4475,77.1925,0.641,HIGH_PRIORITY,0.526,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+9,ZONE-0253,21.4625,77.2125,0.612,HIGH_PRIORITY,0.474,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+10,ZONE-0190,21.4475,77.1975,0.564,HIGH_PRIORITY,0.35,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+11,ZONE-0192,21.4475,77.20750000000001,0.56,HIGH_PRIORITY,0.364,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+12,ZONE-0233,21.457499999999996,77.2125,0.55,HIGH_PRIORITY,0.319,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+13,ZONE-0388,21.497500000000002,77.1875,0.55,MEDIUM_PRIORITY,0.9,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+14,ZONE-0252,21.4625,77.20750000000001,0.548,HIGH_PRIORITY,0.314,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+15,ZONE-0128,21.432499999999997,77.1875,0.547,HIGH_PRIORITY,0.254,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+16,ZONE-0360,21.487499999999997,77.24749999999999,0.545,MEDIUM_PRIORITY,0.888,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+17,ZONE-0021,21.4075,77.1525,0.542,MEDIUM_PRIORITY,0.881,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+18,ZONE-0041,21.4125,77.1525,0.54,MEDIUM_PRIORITY,0.874,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+19,ZONE-0387,21.497500000000002,77.18249999999999,0.536,MEDIUM_PRIORITY,0.865,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+20,ZONE-0281,21.472499999999993,77.1525,0.535,MEDIUM_PRIORITY,0.862,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+21,ZONE-0212,21.4525,77.20750000000001,0.533,HIGH_PRIORITY,0.297,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+22,ZONE-0148,21.4375,77.1875,0.533,HIGH_PRIORITY,0.237,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+23,ZONE-0367,21.492499999999996,77.18249999999999,0.533,MEDIUM_PRIORITY,0.875,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+24,ZONE-0213,21.4525,77.2125,0.525,HIGH_PRIORITY,0.258,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+25,ZONE-0168,21.442499999999995,77.1875,0.521,HIGH_PRIORITY,0.206,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+26,ZONE-0152,21.4375,77.20750000000001,0.52,HIGH_PRIORITY,0.246,103.1,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+27,ZONE-0156,21.4375,77.22749999999999,0.519,MEDIUM_PRIORITY,0.897,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+28,ZONE-0371,21.492499999999996,77.2025,0.519,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+29,ZONE-0188,21.4475,77.1875,0.518,HIGH_PRIORITY,0.199,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+30,ZONE-0046,21.4125,77.17750000000001,0.512,MEDIUM_PRIORITY,0.843,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+31,ZONE-0083,21.422500000000003,77.16250000000001,0.512,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+32,ZONE-0320,21.477500000000006,77.24749999999999,0.511,MEDIUM_PRIORITY,0.803,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+33,ZONE-0227,21.457499999999996,77.18249999999999,0.511,MEDIUM_PRIORITY,0.914,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+34,ZONE-0398,21.497500000000002,77.2375,0.511,MEDIUM_PRIORITY,0.802,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+35,ZONE-0170,21.442499999999995,77.1975,0.51,HIGH_PRIORITY,0.198,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+36,ZONE-0165,21.442499999999995,77.1725,0.503,MEDIUM_PRIORITY,0.855,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+37,ZONE-0208,21.4525,77.1875,0.502,MEDIUM_PRIORITY,0.91,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+38,ZONE-0375,21.492499999999996,77.2225,0.502,MEDIUM_PRIORITY,0.799,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+39,ZONE-0294,21.472499999999993,77.2175,0.5,MEDIUM_PRIORITY,0.868,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+40,ZONE-0076,21.4175,77.22749999999999,0.499,MEDIUM_PRIORITY,0.828,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+41,ZONE-0186,21.4475,77.17750000000001,0.498,MEDIUM_PRIORITY,0.862,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+42,ZONE-0045,21.4125,77.1725,0.498,MEDIUM_PRIORITY,0.806,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+43,ZONE-0049,21.4125,77.1925,0.497,MEDIUM_PRIORITY,0.805,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+44,ZONE-0169,21.442499999999995,77.1925,0.493,HIGH_PRIORITY,0.156,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+45,ZONE-0161,21.442499999999995,77.1525,0.492,MEDIUM_PRIORITY,0.756,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+46,ZONE-0389,21.497500000000002,77.1925,0.491,MEDIUM_PRIORITY,0.752,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+47,ZONE-0336,21.4825,77.22749999999999,0.486,MEDIUM_PRIORITY,0.795,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+48,ZONE-0129,21.432499999999997,77.1925,0.485,HIGH_PRIORITY,0.098,109.07,Regulated Buffer Zone,High priority inspection: Schedule prompt field ground-truthing and coordinate patrol planning.
+49,ZONE-0330,21.4825,77.1975,0.485,MEDIUM_PRIORITY,0.794,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+50,ZONE-0095,21.422500000000003,77.2225,0.482,MEDIUM_PRIORITY,0.804,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+51,ZONE-0342,21.487499999999997,77.1575,0.479,MEDIUM_PRIORITY,0.741,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+52,ZONE-0272,21.4675,77.20750000000001,0.478,MEDIUM_PRIORITY,0.83,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+53,ZONE-0144,21.4375,77.1675,0.476,MEDIUM_PRIORITY,0.771,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+54,ZONE-0106,21.427499999999995,77.17750000000001,0.475,MEDIUM_PRIORITY,0.805,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+55,ZONE-0243,21.4625,77.16250000000001,0.473,MEDIUM_PRIORITY,0.745,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+56,ZONE-0182,21.4475,77.1575,0.472,MEDIUM_PRIORITY,0.723,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+57,ZONE-0029,21.4075,77.1925,0.471,MEDIUM_PRIORITY,0.722,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+58,ZONE-0347,21.487499999999997,77.18249999999999,0.471,MEDIUM_PRIORITY,0.739,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+59,ZONE-0354,21.487499999999997,77.2175,0.464,MEDIUM_PRIORITY,0.722,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+60,ZONE-0121,21.432499999999997,77.1525,0.464,MEDIUM_PRIORITY,0.685,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+61,ZONE-0392,21.497500000000002,77.20750000000001,0.461,MEDIUM_PRIORITY,0.678,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+62,ZONE-0191,21.4475,77.2025,0.46,MEDIUM_PRIORITY,0.841,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+63,ZONE-0305,21.477500000000006,77.1725,0.459,MEDIUM_PRIORITY,0.746,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+64,ZONE-0310,21.477500000000006,77.1975,0.456,MEDIUM_PRIORITY,0.739,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+65,ZONE-0237,21.457499999999996,77.23249999999999,0.447,MEDIUM_PRIORITY,0.697,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+66,ZONE-0039,21.4075,77.24249999999998,0.446,MEDIUM_PRIORITY,0.859,0.0,Outside Designated Sanctuary,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+67,ZONE-0390,21.497500000000002,77.1975,0.443,MEDIUM_PRIORITY,0.633,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+68,ZONE-0111,21.427499999999995,77.2025,0.442,MEDIUM_PRIORITY,0.721,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+69,ZONE-0314,21.477500000000006,77.2175,0.439,MEDIUM_PRIORITY,0.697,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+70,ZONE-0009,21.402499999999993,77.1925,0.43,MEDIUM_PRIORITY,0.6,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+71,ZONE-0101,21.427499999999995,77.1525,0.422,MEDIUM_PRIORITY,0.58,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+72,ZONE-0060,21.4125,77.24749999999999,0.407,MEDIUM_PRIORITY,0.542,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+73,ZONE-0133,21.432499999999997,77.2125,0.405,MEDIUM_PRIORITY,0.648,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+74,ZONE-0283,21.472499999999993,77.16250000000001,0.399,MEDIUM_PRIORITY,0.56,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+75,ZONE-0257,21.4625,77.23249999999999,0.397,MEDIUM_PRIORITY,0.573,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+76,ZONE-0341,21.487499999999997,77.1525,0.392,MEDIUM_PRIORITY,0.505,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+77,ZONE-0063,21.4175,77.16250000000001,0.391,MEDIUM_PRIORITY,0.54,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+78,ZONE-0348,21.487499999999997,77.1875,0.384,MEDIUM_PRIORITY,0.523,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+79,ZONE-0202,21.4525,77.1575,0.383,MEDIUM_PRIORITY,0.501,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+80,ZONE-0344,21.487499999999997,77.1675,0.376,MEDIUM_PRIORITY,0.501,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+81,ZONE-0370,21.492499999999996,77.1975,0.375,MEDIUM_PRIORITY,0.48,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+82,ZONE-0103,21.427499999999995,77.16250000000001,0.371,MEDIUM_PRIORITY,0.489,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+83,ZONE-0277,21.4675,77.23249999999999,0.369,MEDIUM_PRIORITY,0.502,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+84,ZONE-0001,21.402499999999993,77.1525,0.365,MEDIUM_PRIORITY,0.437,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+85,ZONE-0102,21.427499999999995,77.1575,0.365,MEDIUM_PRIORITY,0.457,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+86,ZONE-0132,21.432499999999997,77.20750000000001,0.364,MEDIUM_PRIORITY,0.546,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+87,ZONE-0325,21.4825,77.1725,0.364,MEDIUM_PRIORITY,0.491,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+88,ZONE-0068,21.4175,77.1875,0.363,MEDIUM_PRIORITY,0.489,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+89,ZONE-0094,21.422500000000003,77.2175,0.363,MEDIUM_PRIORITY,0.507,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+90,ZONE-0386,21.497500000000002,77.17750000000001,0.361,MEDIUM_PRIORITY,0.428,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+91,ZONE-0223,21.457499999999996,77.16250000000001,0.36,MEDIUM_PRIORITY,0.461,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+92,ZONE-0372,21.492499999999996,77.20750000000001,0.36,MEDIUM_PRIORITY,0.444,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+93,ZONE-0052,21.4125,77.20750000000001,0.358,MEDIUM_PRIORITY,0.456,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+94,ZONE-0366,21.492499999999996,77.17750000000001,0.357,MEDIUM_PRIORITY,0.436,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+95,ZONE-0105,21.427499999999995,77.1725,0.357,MEDIUM_PRIORITY,0.492,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+96,ZONE-0381,21.497500000000002,77.1525,0.356,MEDIUM_PRIORITY,0.415,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+97,ZONE-0343,21.487499999999997,77.16250000000001,0.355,MEDIUM_PRIORITY,0.449,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+98,ZONE-0400,21.497500000000002,77.24749999999999,0.355,MEDIUM_PRIORITY,0.412,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+99,ZONE-0081,21.422500000000003,77.1525,0.352,MEDIUM_PRIORITY,0.406,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+100,ZONE-0313,21.477500000000006,77.2125,0.351,MEDIUM_PRIORITY,0.477,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+101,ZONE-0082,21.422500000000003,77.1575,0.351,MEDIUM_PRIORITY,0.421,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+102,ZONE-0023,21.4075,77.16250000000001,0.351,MEDIUM_PRIORITY,0.422,0.0,Regulated Buffer Zone,Moderate priority: Review recent high-resolution optical imagery and schedule secondary drone/beat check.
+103,ZONE-0246,21.4625,77.17750000000001,0.349,ROUTINE_MONITORING,0.49,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+104,ZONE-0177,21.442499999999995,77.23249999999999,0.348,ROUTINE_MONITORING,0.45,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+105,ZONE-0301,21.477500000000006,77.1525,0.348,ROUTINE_MONITORING,0.395,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+106,ZONE-0048,21.4125,77.1875,0.347,ROUTINE_MONITORING,0.43,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+107,ZONE-0002,21.402499999999993,77.1575,0.346,ROUTINE_MONITORING,0.391,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+108,ZONE-0323,21.4825,77.16250000000001,0.345,ROUTINE_MONITORING,0.424,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+109,ZONE-0179,21.442499999999995,77.24249999999998,0.345,ROUTINE_MONITORING,0.405,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+110,ZONE-0269,21.4675,77.1925,0.345,ROUTINE_MONITORING,0.499,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+111,ZONE-0051,21.4125,77.2025,0.344,ROUTINE_MONITORING,0.422,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+112,ZONE-0380,21.492499999999996,77.24749999999999,0.343,ROUTINE_MONITORING,0.383,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+113,ZONE-0003,21.402499999999993,77.16250000000001,0.342,ROUTINE_MONITORING,0.38,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+114,ZONE-0026,21.4075,77.17750000000001,0.341,ROUTINE_MONITORING,0.397,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+115,ZONE-0304,21.477500000000006,77.1675,0.34,ROUTINE_MONITORING,0.43,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+116,ZONE-0163,21.442499999999995,77.16250000000001,0.34,ROUTINE_MONITORING,0.413,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+117,ZONE-0070,21.4175,77.1975,0.339,ROUTINE_MONITORING,0.427,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+118,ZONE-0383,21.497500000000002,77.16250000000001,0.339,ROUTINE_MONITORING,0.372,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+119,ZONE-0289,21.472499999999993,77.1925,0.338,ROUTINE_MONITORING,0.462,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+120,ZONE-0011,21.402499999999993,77.2025,0.336,ROUTINE_MONITORING,0.366,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+121,ZONE-0184,21.4475,77.1675,0.336,ROUTINE_MONITORING,0.42,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+122,ZONE-0394,21.497500000000002,77.2175,0.336,ROUTINE_MONITORING,0.366,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+123,ZONE-0171,21.442499999999995,77.2025,0.335,ROUTINE_MONITORING,0.51,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+124,ZONE-0120,21.427499999999995,77.24749999999999,0.334,ROUTINE_MONITORING,0.36,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+125,ZONE-0005,21.402499999999993,77.1725,0.332,ROUTINE_MONITORING,0.354,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+126,ZONE-0287,21.472499999999993,77.18249999999999,0.332,ROUTINE_MONITORING,0.448,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+127,ZONE-0241,21.4625,77.1525,0.332,ROUTINE_MONITORING,0.355,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+128,ZONE-0122,21.432499999999997,77.1575,0.331,ROUTINE_MONITORING,0.37,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+129,ZONE-0364,21.492499999999996,77.1675,0.331,ROUTINE_MONITORING,0.371,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+130,ZONE-0349,21.487499999999997,77.1925,0.331,ROUTINE_MONITORING,0.389,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+131,ZONE-0264,21.4675,77.1675,0.33,ROUTINE_MONITORING,0.406,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+132,ZONE-0074,21.4175,77.2175,0.329,ROUTINE_MONITORING,0.402,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+133,ZONE-0201,21.4525,77.1525,0.329,ROUTINE_MONITORING,0.348,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+134,ZONE-0321,21.4825,77.1525,0.329,ROUTINE_MONITORING,0.348,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+135,ZONE-0125,21.432499999999997,77.1725,0.329,ROUTINE_MONITORING,0.422,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+136,ZONE-0013,21.402499999999993,77.2125,0.329,ROUTINE_MONITORING,0.348,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+137,ZONE-0284,21.472499999999993,77.1675,0.328,ROUTINE_MONITORING,0.401,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+138,ZONE-0298,21.472499999999993,77.2375,0.328,ROUTINE_MONITORING,0.383,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+139,ZONE-0282,21.472499999999993,77.1575,0.327,ROUTINE_MONITORING,0.361,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+140,ZONE-0173,21.442499999999995,77.2125,0.327,ROUTINE_MONITORING,0.471,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+141,ZONE-0352,21.487499999999997,77.20750000000001,0.325,ROUTINE_MONITORING,0.374,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+142,ZONE-0382,21.497500000000002,77.1575,0.325,ROUTINE_MONITORING,0.337,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+143,ZONE-0324,21.4825,77.1675,0.325,ROUTINE_MONITORING,0.393,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+144,ZONE-0346,21.487499999999997,77.17750000000001,0.324,ROUTINE_MONITORING,0.372,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+145,ZONE-0225,21.457499999999996,77.1725,0.324,ROUTINE_MONITORING,0.409,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+146,ZONE-0025,21.4075,77.1725,0.324,ROUTINE_MONITORING,0.353,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+147,ZONE-0222,21.457499999999996,77.1575,0.324,ROUTINE_MONITORING,0.354,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+148,ZONE-0104,21.427499999999995,77.1675,0.323,ROUTINE_MONITORING,0.388,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+149,ZONE-0299,21.472499999999993,77.24249999999998,0.323,ROUTINE_MONITORING,0.35,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+150,ZONE-0183,21.4475,77.16250000000001,0.323,ROUTINE_MONITORING,0.369,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+151,ZONE-0356,21.487499999999997,77.22749999999999,0.322,ROUTINE_MONITORING,0.367,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+152,ZONE-0109,21.427499999999995,77.1925,0.321,ROUTINE_MONITORING,0.42,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+153,ZONE-0369,21.492499999999996,77.1925,0.321,ROUTINE_MONITORING,0.347,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+154,ZONE-0157,21.4375,77.23249999999999,0.321,ROUTINE_MONITORING,0.384,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+155,ZONE-0326,21.4825,77.17750000000001,0.321,ROUTINE_MONITORING,0.384,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+156,ZONE-0030,21.4075,77.1975,0.321,ROUTINE_MONITORING,0.346,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+157,ZONE-0345,21.487499999999997,77.1725,0.32,ROUTINE_MONITORING,0.362,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+158,ZONE-0359,21.487499999999997,77.24249999999998,0.32,ROUTINE_MONITORING,0.343,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+159,ZONE-0329,21.4825,77.1925,0.317,ROUTINE_MONITORING,0.374,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+160,ZONE-0297,21.472499999999993,77.23249999999999,0.317,ROUTINE_MONITORING,0.372,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+161,ZONE-0353,21.487499999999997,77.2125,0.316,ROUTINE_MONITORING,0.351,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+162,ZONE-0073,21.4175,77.2125,0.316,ROUTINE_MONITORING,0.37,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+163,ZONE-0022,21.4075,77.1575,0.315,ROUTINE_MONITORING,0.332,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+164,ZONE-0327,21.4825,77.18249999999999,0.315,ROUTINE_MONITORING,0.368,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+165,ZONE-0181,21.4475,77.1525,0.315,ROUTINE_MONITORING,0.313,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+166,ZONE-0065,21.4175,77.1725,0.315,ROUTINE_MONITORING,0.368,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+167,ZONE-0056,21.4125,77.22749999999999,0.315,ROUTINE_MONITORING,0.349,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+168,ZONE-0044,21.4125,77.1675,0.314,ROUTINE_MONITORING,0.346,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+169,ZONE-0066,21.4175,77.17750000000001,0.314,ROUTINE_MONITORING,0.365,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+170,ZONE-0008,21.402499999999993,77.1875,0.314,ROUTINE_MONITORING,0.311,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+171,ZONE-0242,21.4625,77.1575,0.313,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+172,ZONE-0331,21.4825,77.2025,0.313,ROUTINE_MONITORING,0.363,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+173,ZONE-0032,21.4075,77.20750000000001,0.313,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+174,ZONE-0084,21.422500000000003,77.1675,0.313,ROUTINE_MONITORING,0.364,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+175,ZONE-0263,21.4675,77.16250000000001,0.312,ROUTINE_MONITORING,0.341,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+176,ZONE-0080,21.4175,77.24749999999999,0.312,ROUTINE_MONITORING,0.304,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+177,ZONE-0198,21.4475,77.2375,0.312,ROUTINE_MONITORING,0.343,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+178,ZONE-0205,21.4525,77.1725,0.312,ROUTINE_MONITORING,0.378,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+179,ZONE-0017,21.402499999999993,77.23249999999999,0.311,ROUTINE_MONITORING,0.302,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+180,ZONE-0004,21.402499999999993,77.1675,0.311,ROUTINE_MONITORING,0.303,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+181,ZONE-0147,21.4375,77.18249999999999,0.31,ROUTINE_MONITORING,0.41,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+182,ZONE-0293,21.472499999999993,77.2125,0.31,ROUTINE_MONITORING,0.391,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+183,ZONE-0240,21.457499999999996,77.24749999999999,0.31,ROUTINE_MONITORING,0.3,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+184,ZONE-0015,21.402499999999993,77.2225,0.309,ROUTINE_MONITORING,0.297,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+185,ZONE-0239,21.457499999999996,77.24249999999998,0.309,ROUTINE_MONITORING,0.315,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+186,ZONE-0334,21.4825,77.2175,0.309,ROUTINE_MONITORING,0.352,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+187,ZONE-0271,21.4675,77.2025,0.309,ROUTINE_MONITORING,0.408,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+188,ZONE-0053,21.4125,77.2125,0.308,ROUTINE_MONITORING,0.332,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+189,ZONE-0174,21.442499999999995,77.2175,0.308,ROUTINE_MONITORING,0.605,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+190,ZONE-0261,21.4675,77.1525,0.308,ROUTINE_MONITORING,0.294,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+191,ZONE-0014,21.402499999999993,77.2175,0.307,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+192,ZONE-0143,21.4375,77.16250000000001,0.306,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+193,ZONE-0016,21.402499999999993,77.22749999999999,0.306,ROUTINE_MONITORING,0.29,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+194,ZONE-0038,21.4075,77.2375,0.305,ROUTINE_MONITORING,0.307,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+195,ZONE-0162,21.442499999999995,77.1575,0.305,ROUTINE_MONITORING,0.305,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+196,ZONE-0195,21.4475,77.2225,0.304,ROUTINE_MONITORING,0.378,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+197,ZONE-0306,21.477500000000006,77.17750000000001,0.302,ROUTINE_MONITORING,0.353,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+198,ZONE-0280,21.4675,77.24749999999999,0.302,ROUTINE_MONITORING,0.28,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+199,ZONE-0024,21.4075,77.1675,0.302,ROUTINE_MONITORING,0.298,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+200,ZONE-0215,21.4525,77.2225,0.301,ROUTINE_MONITORING,0.37,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+201,ZONE-0265,21.4675,77.1725,0.301,ROUTINE_MONITORING,0.351,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+202,ZONE-0055,21.4125,77.2225,0.3,ROUTINE_MONITORING,0.313,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+203,ZONE-0309,21.477500000000006,77.1925,0.299,ROUTINE_MONITORING,0.345,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+204,ZONE-0396,21.497500000000002,77.22749999999999,0.298,ROUTINE_MONITORING,0.27,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+205,ZONE-0399,21.497500000000002,77.24249999999998,0.298,ROUTINE_MONITORING,0.269,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+206,ZONE-0031,21.4075,77.2025,0.298,ROUTINE_MONITORING,0.288,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+207,ZONE-0303,21.477500000000006,77.16250000000001,0.297,ROUTINE_MONITORING,0.305,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+208,ZONE-0363,21.492499999999996,77.16250000000001,0.297,ROUTINE_MONITORING,0.285,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+209,ZONE-0176,21.442499999999995,77.22749999999999,0.297,ROUTINE_MONITORING,0.34,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+210,ZONE-0012,21.402499999999993,77.20750000000001,0.296,ROUTINE_MONITORING,0.266,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+211,ZONE-0085,21.422500000000003,77.1725,0.296,ROUTINE_MONITORING,0.338,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+212,ZONE-0054,21.4125,77.2175,0.295,ROUTINE_MONITORING,0.299,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+213,ZONE-0067,21.4175,77.18249999999999,0.295,ROUTINE_MONITORING,0.319,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+214,ZONE-0351,21.487499999999997,77.2025,0.295,ROUTINE_MONITORING,0.3,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+215,ZONE-0258,21.4625,77.2375,0.294,ROUTINE_MONITORING,0.298,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+216,ZONE-0061,21.4175,77.1525,0.294,ROUTINE_MONITORING,0.26,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+217,ZONE-0385,21.497500000000002,77.1725,0.294,ROUTINE_MONITORING,0.259,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+218,ZONE-0316,21.477500000000006,77.22749999999999,0.293,ROUTINE_MONITORING,0.33,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+219,ZONE-0142,21.4375,77.1575,0.293,ROUTINE_MONITORING,0.275,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+220,ZONE-0236,21.457499999999996,77.22749999999999,0.293,ROUTINE_MONITORING,0.332,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+221,ZONE-0155,21.4375,77.2225,0.292,ROUTINE_MONITORING,0.546,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+222,ZONE-0279,21.4675,77.24249999999998,0.291,ROUTINE_MONITORING,0.27,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+223,ZONE-0374,21.492499999999996,77.2175,0.291,ROUTINE_MONITORING,0.271,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+224,ZONE-0087,21.422500000000003,77.18249999999999,0.291,ROUTINE_MONITORING,0.327,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+225,ZONE-0010,21.402499999999993,77.1975,0.29,ROUTINE_MONITORING,0.25,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+226,ZONE-0040,21.4075,77.24749999999999,0.29,ROUTINE_MONITORING,0.251,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+227,ZONE-0151,21.4375,77.2025,0.29,ROUTINE_MONITORING,0.38,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+228,ZONE-0037,21.4075,77.23249999999999,0.289,ROUTINE_MONITORING,0.266,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+229,ZONE-0078,21.4175,77.2375,0.288,ROUTINE_MONITORING,0.282,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+230,ZONE-0302,21.477500000000006,77.1575,0.287,ROUTINE_MONITORING,0.261,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+231,ZONE-0328,21.4825,77.1875,0.287,ROUTINE_MONITORING,0.299,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+232,ZONE-0219,21.4525,77.24249999999998,0.286,ROUTINE_MONITORING,0.259,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+233,ZONE-0058,21.4125,77.2375,0.286,ROUTINE_MONITORING,0.478,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+234,ZONE-0224,21.457499999999996,77.1675,0.285,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+235,ZONE-0235,21.457499999999996,77.2225,0.283,ROUTINE_MONITORING,0.324,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+236,ZONE-0378,21.492499999999996,77.2375,0.282,ROUTINE_MONITORING,0.248,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+237,ZONE-0007,21.402499999999993,77.18249999999999,0.282,ROUTINE_MONITORING,0.23,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+238,ZONE-0231,21.457499999999996,77.2025,0.282,ROUTINE_MONITORING,0.377,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+239,ZONE-0259,21.4625,77.24249999999998,0.281,ROUTINE_MONITORING,0.245,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+240,ZONE-0318,21.477500000000006,77.2375,0.281,ROUTINE_MONITORING,0.264,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+241,ZONE-0096,21.422500000000003,77.22749999999999,0.281,ROUTINE_MONITORING,0.302,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+242,ZONE-0134,21.432499999999997,77.2175,0.281,ROUTINE_MONITORING,0.339,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+243,ZONE-0064,21.4175,77.1675,0.28,ROUTINE_MONITORING,0.28,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+244,ZONE-0290,21.472499999999993,77.1975,0.28,ROUTINE_MONITORING,0.316,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+245,ZONE-0047,21.4125,77.18249999999999,0.28,ROUTINE_MONITORING,0.262,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+246,ZONE-0145,21.4375,77.1725,0.28,ROUTINE_MONITORING,0.299,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+247,ZONE-0210,21.4525,77.1975,0.28,ROUTINE_MONITORING,0.392,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+248,ZONE-0100,21.422500000000003,77.24749999999999,0.279,ROUTINE_MONITORING,0.223,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+249,ZONE-0140,21.432499999999997,77.24749999999999,0.279,ROUTINE_MONITORING,0.223,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+250,ZONE-0160,21.4375,77.24749999999999,0.279,ROUTINE_MONITORING,0.223,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+251,ZONE-0391,21.497500000000002,77.2025,0.278,ROUTINE_MONITORING,0.22,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+252,ZONE-0193,21.4475,77.2125,0.278,ROUTINE_MONITORING,0.35,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+253,ZONE-0097,21.422500000000003,77.23249999999999,0.278,ROUTINE_MONITORING,0.276,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+254,ZONE-0093,21.422500000000003,77.2125,0.277,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+255,ZONE-0043,21.4125,77.16250000000001,0.277,ROUTINE_MONITORING,0.254,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+256,ZONE-0248,21.4625,77.1875,0.276,ROUTINE_MONITORING,0.343,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+257,ZONE-0114,21.427499999999995,77.2175,0.275,ROUTINE_MONITORING,0.305,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+258,ZONE-0130,21.432499999999997,77.1975,0.275,ROUTINE_MONITORING,0.324,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+259,ZONE-0164,21.442499999999995,77.1675,0.275,ROUTINE_MONITORING,0.267,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+260,ZONE-0373,21.492499999999996,77.2125,0.274,ROUTINE_MONITORING,0.228,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+261,ZONE-0266,21.4675,77.17750000000001,0.274,ROUTINE_MONITORING,0.302,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+262,ZONE-0335,21.4825,77.2225,0.273,ROUTINE_MONITORING,0.264,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+263,ZONE-0092,21.422500000000003,77.20750000000001,0.273,ROUTINE_MONITORING,0.28,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+264,ZONE-0307,21.477500000000006,77.18249999999999,0.272,ROUTINE_MONITORING,0.279,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+265,ZONE-0285,21.472499999999993,77.1725,0.271,ROUTINE_MONITORING,0.276,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+266,ZONE-0291,21.472499999999993,77.2025,0.271,ROUTINE_MONITORING,0.295,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+267,ZONE-0062,21.4175,77.1575,0.271,ROUTINE_MONITORING,0.222,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+268,ZONE-0228,21.457499999999996,77.1875,0.271,ROUTINE_MONITORING,0.331,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+269,ZONE-0107,21.427499999999995,77.18249999999999,0.27,ROUTINE_MONITORING,0.292,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+270,ZONE-0027,21.4075,77.18249999999999,0.27,ROUTINE_MONITORING,0.219,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+271,ZONE-0267,21.4675,77.18249999999999,0.269,ROUTINE_MONITORING,0.307,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+272,ZONE-0322,21.4825,77.1575,0.269,ROUTINE_MONITORING,0.215,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+273,ZONE-0311,21.477500000000006,77.2025,0.269,ROUTINE_MONITORING,0.27,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+274,ZONE-0296,21.472499999999993,77.22749999999999,0.269,ROUTINE_MONITORING,0.271,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+275,ZONE-0019,21.402499999999993,77.24249999999998,0.268,ROUTINE_MONITORING,0.396,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+276,ZONE-0250,21.4625,77.1975,0.268,ROUTINE_MONITORING,0.323,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+277,ZONE-0131,21.432499999999997,77.2025,0.268,ROUTINE_MONITORING,0.306,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+278,ZONE-0135,21.432499999999997,77.2225,0.268,ROUTINE_MONITORING,0.288,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+279,ZONE-0028,21.4075,77.1875,0.267,ROUTINE_MONITORING,0.212,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+280,ZONE-0141,21.4375,77.1525,0.267,ROUTINE_MONITORING,0.192,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+281,ZONE-0006,21.402499999999993,77.17750000000001,0.267,ROUTINE_MONITORING,0.192,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+282,ZONE-0319,21.477500000000006,77.24249999999998,0.267,ROUTINE_MONITORING,0.211,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+283,ZONE-0221,21.457499999999996,77.1525,0.266,ROUTINE_MONITORING,0.19,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+284,ZONE-0333,21.4825,77.2125,0.266,ROUTINE_MONITORING,0.246,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+285,ZONE-0069,21.4175,77.1925,0.266,ROUTINE_MONITORING,0.245,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+286,ZONE-0153,21.4375,77.2125,0.266,ROUTINE_MONITORING,0.319,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+287,ZONE-0108,21.427499999999995,77.1875,0.265,ROUTINE_MONITORING,0.279,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+288,ZONE-0185,21.4475,77.1725,0.265,ROUTINE_MONITORING,0.261,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+289,ZONE-0332,21.4825,77.20750000000001,0.265,ROUTINE_MONITORING,0.242,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+290,ZONE-0308,21.477500000000006,77.1875,0.265,ROUTINE_MONITORING,0.262,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+291,ZONE-0312,21.477500000000006,77.20750000000001,0.264,ROUTINE_MONITORING,0.258,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+292,ZONE-0075,21.4175,77.2225,0.263,ROUTINE_MONITORING,0.238,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+293,ZONE-0273,21.4675,77.2125,0.263,ROUTINE_MONITORING,0.293,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+294,ZONE-0115,21.427499999999995,77.2225,0.262,ROUTINE_MONITORING,0.271,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+295,ZONE-0167,21.442499999999995,77.18249999999999,0.261,ROUTINE_MONITORING,0.287,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+296,ZONE-0393,21.497500000000002,77.2125,0.261,ROUTINE_MONITORING,0.177,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+297,ZONE-0274,21.4675,77.2175,0.261,ROUTINE_MONITORING,0.288,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+298,ZONE-0178,21.442499999999995,77.2375,0.26,ROUTINE_MONITORING,0.211,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+299,ZONE-0057,21.4125,77.23249999999999,0.258,ROUTINE_MONITORING,0.206,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+300,ZONE-0251,21.4625,77.2025,0.257,ROUTINE_MONITORING,0.297,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+301,ZONE-0089,21.422500000000003,77.1925,0.257,ROUTINE_MONITORING,0.242,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+302,ZONE-0050,21.4125,77.1975,0.256,ROUTINE_MONITORING,0.203,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+303,ZONE-0123,21.432499999999997,77.16250000000001,0.255,ROUTINE_MONITORING,0.2,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+304,ZONE-0200,21.4475,77.24749999999999,0.254,ROUTINE_MONITORING,0.159,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+305,ZONE-0138,21.432499999999997,77.2375,0.254,ROUTINE_MONITORING,0.198,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+306,ZONE-0288,21.472499999999993,77.1875,0.254,ROUTINE_MONITORING,0.253,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+307,ZONE-0238,21.457499999999996,77.2375,0.252,ROUTINE_MONITORING,0.192,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+308,ZONE-0361,21.492499999999996,77.1525,0.251,ROUTINE_MONITORING,0.152,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+309,ZONE-0220,21.4525,77.24749999999999,0.251,ROUTINE_MONITORING,0.153,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+310,ZONE-0086,21.422500000000003,77.17750000000001,0.25,ROUTINE_MONITORING,0.224,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+311,ZONE-0113,21.427499999999995,77.2125,0.25,ROUTINE_MONITORING,0.243,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+312,ZONE-0088,21.422500000000003,77.1875,0.249,ROUTINE_MONITORING,0.222,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+313,ZONE-0034,21.4075,77.2175,0.249,ROUTINE_MONITORING,0.167,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+314,ZONE-0018,21.402499999999993,77.2375,0.249,ROUTINE_MONITORING,0.147,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+315,ZONE-0110,21.427499999999995,77.1975,0.249,ROUTINE_MONITORING,0.239,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+316,ZONE-0217,21.4525,77.23249999999999,0.248,ROUTINE_MONITORING,0.2,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+317,ZONE-0355,21.487499999999997,77.2225,0.248,ROUTINE_MONITORING,0.181,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+318,ZONE-0365,21.492499999999996,77.1725,0.248,ROUTINE_MONITORING,0.164,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+319,ZONE-0077,21.4175,77.23249999999999,0.247,ROUTINE_MONITORING,0.198,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+320,ZONE-0245,21.4625,77.1725,0.247,ROUTINE_MONITORING,0.215,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+321,ZONE-0337,21.4825,77.23249999999999,0.245,ROUTINE_MONITORING,0.194,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+322,ZONE-0262,21.4675,77.1575,0.245,ROUTINE_MONITORING,0.156,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+323,ZONE-0194,21.4475,77.2175,0.245,ROUTINE_MONITORING,0.248,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+324,ZONE-0090,21.422500000000003,77.1975,0.243,ROUTINE_MONITORING,0.207,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+325,ZONE-0175,21.442499999999995,77.2225,0.242,ROUTINE_MONITORING,0.221,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+326,ZONE-0368,21.492499999999996,77.1875,0.242,ROUTINE_MONITORING,0.148,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+327,ZONE-0072,21.4175,77.20750000000001,0.241,ROUTINE_MONITORING,0.182,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+328,ZONE-0196,21.4475,77.22749999999999,0.241,ROUTINE_MONITORING,0.201,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+329,ZONE-0278,21.4675,77.2375,0.24,ROUTINE_MONITORING,0.162,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+330,ZONE-0249,21.4625,77.1925,0.24,ROUTINE_MONITORING,0.254,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+331,ZONE-0270,21.4675,77.1975,0.24,ROUTINE_MONITORING,0.235,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+332,ZONE-0268,21.4675,77.1875,0.24,ROUTINE_MONITORING,0.235,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+333,ZONE-0209,21.4525,77.1925,0.239,ROUTINE_MONITORING,0.269,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+334,ZONE-0119,21.427499999999995,77.24249999999998,0.239,ROUTINE_MONITORING,0.14,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+335,ZONE-0300,21.472499999999993,77.24749999999999,0.237,ROUTINE_MONITORING,0.118,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+336,ZONE-0340,21.4825,77.24749999999999,0.237,ROUTINE_MONITORING,0.118,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+337,ZONE-0376,21.492499999999996,77.22749999999999,0.236,ROUTINE_MONITORING,0.133,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+338,ZONE-0362,21.492499999999996,77.1575,0.236,ROUTINE_MONITORING,0.134,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+339,ZONE-0216,21.4525,77.22749999999999,0.235,ROUTINE_MONITORING,0.187,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+340,ZONE-0379,21.492499999999996,77.24249999999998,0.234,ROUTINE_MONITORING,0.128,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+341,ZONE-0042,21.4125,77.1575,0.233,ROUTINE_MONITORING,0.125,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+342,ZONE-0275,21.4675,77.2225,0.232,ROUTINE_MONITORING,0.196,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+343,ZONE-0197,21.4475,77.23249999999999,0.231,ROUTINE_MONITORING,0.157,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+344,ZONE-0350,21.487499999999997,77.1975,0.229,ROUTINE_MONITORING,0.135,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+345,ZONE-0256,21.4625,77.22749999999999,0.229,ROUTINE_MONITORING,0.172,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+346,ZONE-0091,21.422500000000003,77.2025,0.229,ROUTINE_MONITORING,0.17,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+347,ZONE-0315,21.477500000000006,77.2225,0.229,ROUTINE_MONITORING,0.172,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+348,ZONE-0384,21.497500000000002,77.1675,0.228,ROUTINE_MONITORING,0.095,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+349,ZONE-0112,21.427499999999995,77.20750000000001,0.227,ROUTINE_MONITORING,0.185,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+350,ZONE-0286,21.472499999999993,77.17750000000001,0.227,ROUTINE_MONITORING,0.184,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+351,ZONE-0395,21.497500000000002,77.2225,0.226,ROUTINE_MONITORING,0.089,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+352,ZONE-0154,21.4375,77.2175,0.225,ROUTINE_MONITORING,0.397,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+353,ZONE-0357,21.487499999999997,77.23249999999999,0.225,ROUTINE_MONITORING,0.125,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+354,ZONE-0338,21.4825,77.2375,0.224,ROUTINE_MONITORING,0.121,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+355,ZONE-0199,21.4475,77.24249999999998,0.224,ROUTINE_MONITORING,0.104,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+356,ZONE-0226,21.457499999999996,77.17750000000001,0.224,ROUTINE_MONITORING,0.177,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+357,ZONE-0292,21.472499999999993,77.20750000000001,0.223,ROUTINE_MONITORING,0.174,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+358,ZONE-0204,21.4525,77.1675,0.223,ROUTINE_MONITORING,0.137,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+359,ZONE-0207,21.4525,77.18249999999999,0.223,ROUTINE_MONITORING,0.194,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+360,ZONE-0116,21.427499999999995,77.22749999999999,0.223,ROUTINE_MONITORING,0.156,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+361,ZONE-0397,21.497500000000002,77.23249999999999,0.221,ROUTINE_MONITORING,0.077,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+362,ZONE-0033,21.4075,77.2125,0.221,ROUTINE_MONITORING,0.097,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+363,ZONE-0158,21.4375,77.2375,0.22,ROUTINE_MONITORING,0.113,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+364,ZONE-0377,21.492499999999996,77.23249999999999,0.22,ROUTINE_MONITORING,0.093,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+365,ZONE-0244,21.4625,77.1675,0.219,ROUTINE_MONITORING,0.127,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+366,ZONE-0036,21.4075,77.22749999999999,0.219,ROUTINE_MONITORING,0.092,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+367,ZONE-0230,21.457499999999996,77.1975,0.215,ROUTINE_MONITORING,0.211,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+368,ZONE-0218,21.4525,77.2375,0.214,ROUTINE_MONITORING,0.098,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+369,ZONE-0339,21.4825,77.24249999999998,0.214,ROUTINE_MONITORING,0.078,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+370,ZONE-0137,21.432499999999997,77.23249999999999,0.214,ROUTINE_MONITORING,0.115,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+371,ZONE-0260,21.4625,77.24749999999999,0.214,ROUTINE_MONITORING,0.059,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+372,ZONE-0098,21.422500000000003,77.2375,0.211,ROUTINE_MONITORING,0.09,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+373,ZONE-0203,21.4525,77.16250000000001,0.211,ROUTINE_MONITORING,0.089,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+374,ZONE-0071,21.4175,77.2025,0.209,ROUTINE_MONITORING,0.102,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+375,ZONE-0124,21.432499999999997,77.1675,0.208,ROUTINE_MONITORING,0.1,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+376,ZONE-0206,21.4525,77.17750000000001,0.208,ROUTINE_MONITORING,0.138,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+377,ZONE-0127,21.432499999999997,77.18249999999999,0.207,ROUTINE_MONITORING,0.154,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+378,ZONE-0180,21.442499999999995,77.24749999999999,0.207,ROUTINE_MONITORING,0.043,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+379,ZONE-0166,21.442499999999995,77.17750000000001,0.206,ROUTINE_MONITORING,0.131,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+380,ZONE-0211,21.4525,77.2025,0.205,ROUTINE_MONITORING,0.204,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+381,ZONE-0035,21.4075,77.2225,0.205,ROUTINE_MONITORING,0.056,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+382,ZONE-0146,21.4375,77.17750000000001,0.204,ROUTINE_MONITORING,0.128,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+383,ZONE-0099,21.422500000000003,77.24249999999998,0.203,ROUTINE_MONITORING,0.052,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+384,ZONE-0247,21.4625,77.18249999999999,0.202,ROUTINE_MONITORING,0.141,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
 385,ZONE-0126,21.432499999999997,77.17750000000001,0.197,ROUTINE_MONITORING,0.11,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-386,ZONE-0229,21.457499999999996,77.1925,0.196,ROUTINE_MONITORING,0.163,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-387,ZONE-0059,21.4125,77.24249999999998,0.196,ROUTINE_MONITORING,0.234,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-388,ZONE-0159,21.4375,77.24249999999998,0.195,ROUTINE_MONITORING,0.03,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-389,ZONE-0276,21.4675,77.22749999999999,0.195,ROUTINE_MONITORING,0.087,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-390,ZONE-0118,21.427499999999995,77.2375,0.195,ROUTINE_MONITORING,0.049,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-391,ZONE-0169,21.442499999999995,77.1925,0.193,ROUTINE_MONITORING,0.156,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-392,ZONE-0136,21.432499999999997,77.22749999999999,0.189,ROUTINE_MONITORING,0.071,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-393,ZONE-0139,21.432499999999997,77.24249999999998,0.187,ROUTINE_MONITORING,0.01,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+386,ZONE-0295,21.472499999999993,77.2225,0.197,ROUTINE_MONITORING,0.11,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+387,ZONE-0187,21.4475,77.18249999999999,0.197,ROUTINE_MONITORING,0.127,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+388,ZONE-0229,21.457499999999996,77.1925,0.196,ROUTINE_MONITORING,0.163,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+389,ZONE-0059,21.4125,77.24249999999998,0.196,ROUTINE_MONITORING,0.234,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+390,ZONE-0159,21.4375,77.24249999999998,0.195,ROUTINE_MONITORING,0.03,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+391,ZONE-0276,21.4675,77.22749999999999,0.195,ROUTINE_MONITORING,0.087,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+392,ZONE-0118,21.427499999999995,77.2375,0.195,ROUTINE_MONITORING,0.049,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+393,ZONE-0136,21.432499999999997,77.22749999999999,0.189,ROUTINE_MONITORING,0.071,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
 394,ZONE-0358,21.487499999999997,77.2375,0.187,ROUTINE_MONITORING,0.03,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-395,ZONE-0117,21.427499999999995,77.23249999999999,0.185,ROUTINE_MONITORING,0.043,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
-396,ZONE-0129,21.432499999999997,77.1925,0.185,ROUTINE_MONITORING,0.098,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+395,ZONE-0139,21.432499999999997,77.24249999999998,0.187,ROUTINE_MONITORING,0.01,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
+396,ZONE-0117,21.427499999999995,77.23249999999999,0.185,ROUTINE_MONITORING,0.043,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
 397,ZONE-0317,21.477500000000006,77.23249999999999,0.181,ROUTINE_MONITORING,0.034,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
 398,ZONE-0255,21.4625,77.2225,0.177,ROUTINE_MONITORING,0.06,0.0,Regulated Buffer Zone,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.
 399,ZONE-0020,21.402499999999993,77.24749999999999,0.161,ROUTINE_MONITORING,0.128,0.0,Outside Designated Sanctuary,Routine surveillance: Continue automated satellite surveillance and monitor seasonal trends.

@@ -7,7 +7,7 @@ Status Verification Workflow, and SQLite Persistence.
 import streamlit as st
 import pandas as pd
 
-from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header
+from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header, is_dark_theme
 from modules.alert_generation import list_alerts, review_alert
 from modules.report_generation import generate_alerts_csv
 
@@ -111,7 +111,12 @@ if filtered_alerts:
         
         with c_det1:
             sev = selected_alert.get("severity", "LOW")
-            sev_color = "#dc2626" if sev == "HIGH" else ("#d97706" if sev == "MEDIUM" else "#2563eb")
+            dark_mode = is_dark_theme()
+            if dark_mode:
+                sev_color = "#f87171" if sev == "HIGH" else ("#fbbf24" if sev == "MEDIUM" else "#21c5ed")
+            else:
+                sev_color = "#dc2626" if sev == "HIGH" else ("#d97706" if sev == "MEDIUM" else "#2563eb")
+            rec_color = "#2cdab3" if dark_mode else "#10b981"
             
             leg_score_val = selected_alert.get("illegality_score")
             leg_score_txt = f"{float(leg_score_val):.2f} / 1.00" if leg_score_val is not None else "Not screened"
@@ -126,7 +131,7 @@ if filtered_alerts:
     <p style="margin: 4px 0; font-size: 13.5px;"><b>Affected Area:</b> {f"{selected_alert['affected_area_ha']:.2f} ha" if selected_alert.get('affected_area_ha') else 'Geographic area unavailable'}</p>
     <p style="margin: 4px 0; font-size: 13.5px;"><b>Legality Screening Status:</b> <code>{leg_status_txt}</code> &nbsp;|&nbsp; <b>Illegality Score:</b> <b>{leg_score_txt}</b></p>
     <p style="margin: 8px 0; font-size: 13.5px;"><b>Reason for Trigger:</b><br>{selected_alert['reason']}</p>
-    <p style="margin: 8px 0; font-size: 13.5px;"><b>Recommended Follow-Up Action:</b><br><span style="color: #10b981; font-weight: 600;">{selected_alert['recommended_action']}</span></p>
+    <p style="margin: 8px 0; font-size: 13.5px;"><b>Recommended Follow-Up Action:</b><br><span style="color: {rec_color}; font-weight: 600;">{selected_alert['recommended_action']}</span></p>
     <p style="margin: 4px 0; font-size: 12px; opacity: 0.75;">Logged at: {selected_alert['created_at']}</p>
 </div>
 """, unsafe_allow_html=True)

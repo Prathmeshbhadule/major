@@ -178,7 +178,7 @@ m = folium.Map(
 if is_all_india:
     m.fit_bounds(INDIA_BOUNDS)
 
-# 1. Base Tile Layers
+# 1. Base Tile Layers (100% keyless providers — no API key required)
 folium.TileLayer(
     tiles="OpenStreetMap",
     name="Street Map (OpenStreetMap)",
@@ -187,16 +187,17 @@ folium.TileLayer(
 ).add_to(m)
 
 folium.TileLayer(
-    tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-    attr="Esri World Imagery",
-    name="Satellite Imagery (Esri Base)",
+    tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    attr="Esri, HERE, Garmin, © OpenStreetMap contributors",
+    name="Dark Minimal (Esri Canvas)",
     overlay=False,
     control=True
 ).add_to(m)
 
 folium.TileLayer(
-    tiles="CartoDB positron",
-    name="Light Minimal (CartoDB)",
+    tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    attr="Esri World Imagery",
+    name="Satellite Imagery (Esri Base)",
     overlay=False,
     control=True
 ).add_to(m)

@@ -10,7 +10,7 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header, render_probability_bars
+from modules.ui_common import apply_custom_theme, init_session_state, render_sidebar, render_header, render_probability_bars, is_dark_theme
 from src.risk_prediction import ForestRiskPredictor
 from src.prevention import PreventionPrioritizer
 
@@ -76,26 +76,39 @@ with tab_risk:
             med_risk = len(df_prio[(df_prio["predicted_risk_score"] >= 0.35) & (df_prio["predicted_risk_score"] < 0.65)])
             low_risk = len(df_prio[df_prio["predicted_risk_score"] < 0.35])
 
+            dark_mode = is_dark_theme()
             col_t1, col_t2, col_t3 = st.columns(3)
             with col_t1:
+                bg1 = "rgba(239, 68, 68, 0.14)" if dark_mode else "#fee2e2"
+                bd1 = "1px solid rgba(239, 68, 68, 0.35)" if dark_mode else "none"
+                fg1_h = "#fca5a5" if dark_mode else "#991b1b"
+                fg1_s = "#f87171" if dark_mode else "#b91c1c"
                 st.markdown(f"""
-                <div style="background: #fee2e2; border-radius: 6px; padding: 12px; text-align: center;">
-                    <b style="color: #991b1b; font-size: 20px;">{high_risk} Cells</b><br>
-                    <span style="color: #b91c1c; font-size: 12px;">High Vulnerability (&ge;0.65)</span>
+                <div style="background: {bg1}; border: {bd1}; border-radius: 10px; padding: 14px; text-align: center;">
+                    <b style="color: {fg1_h}; font-size: 20px; font-family: 'Space Grotesk', sans-serif;">{high_risk} Cells</b><br>
+                    <span style="color: {fg1_s}; font-size: 11px; font-family: 'JetBrains Mono', monospace;">High Vulnerability (&ge;0.65)</span>
                 </div>
                 """, unsafe_allow_html=True)
             with col_t2:
+                bg2 = "rgba(174, 149, 80, 0.16)" if dark_mode else "#fef3c7"
+                bd2 = "1px solid rgba(174, 149, 80, 0.40)" if dark_mode else "none"
+                fg2_h = "#fcd34d" if dark_mode else "#92400e"
+                fg2_s = "#ae9550" if dark_mode else "#b45309"
                 st.markdown(f"""
-                <div style="background: #fef3c7; border-radius: 6px; padding: 12px; text-align: center;">
-                    <b style="color: #92400e; font-size: 20px;">{med_risk} Cells</b><br>
-                    <span style="color: #b45309; font-size: 12px;">Moderate Risk (0.35-0.65)</span>
+                <div style="background: {bg2}; border: {bd2}; border-radius: 10px; padding: 14px; text-align: center;">
+                    <b style="color: {fg2_h}; font-size: 20px; font-family: 'Space Grotesk', sans-serif;">{med_risk} Cells</b><br>
+                    <span style="color: {fg2_s}; font-size: 11px; font-family: 'JetBrains Mono', monospace;">Moderate Risk (0.35-0.65)</span>
                 </div>
                 """, unsafe_allow_html=True)
             with col_t3:
+                bg3 = "rgba(33, 197, 237, 0.12)" if dark_mode else "#dbeafe"
+                bd3 = "1px solid rgba(33, 197, 237, 0.35)" if dark_mode else "none"
+                fg3_h = "#67e8f9" if dark_mode else "#1e40af"
+                fg3_s = "#21c5ed" if dark_mode else "#2563eb"
                 st.markdown(f"""
-                <div style="background: #dbeafe; border-radius: 6px; padding: 12px; text-align: center;">
-                    <b style="color: #1e40af; font-size: 20px;">{low_risk} Cells</b><br>
-                    <span style="color: #2563eb; font-size: 12px;">Low Risk / Stable (<0.35)</span>
+                <div style="background: {bg3}; border: {bd3}; border-radius: 10px; padding: 14px; text-align: center;">
+                    <b style="color: {fg3_h}; font-size: 20px; font-family: 'Space Grotesk', sans-serif;">{low_risk} Cells</b><br>
+                    <span style="color: {fg3_s}; font-size: 11px; font-family: 'JetBrains Mono', monospace;">Low Risk / Stable (&lt;0.35)</span>
                 </div>
                 """, unsafe_allow_html=True)
 
